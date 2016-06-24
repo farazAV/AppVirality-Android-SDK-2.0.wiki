@@ -21,3 +21,5 @@ dependencies {
 
 }
 ```
+
+<H4>STEP 2 - Set up your AppVirality Keys</H4>
