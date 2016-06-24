@@ -28,9 +28,9 @@ dependencies {
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/App-key-obtaining.jpg?raw=true)
 
-2) Open <b>AndroidManifest.xml</b> file of your project, add a <i>meta-data</i> element to the <i>application</i> element, with <i>name</i> as <b>com.appvirality.sdk.AppViralityApiKey</b> and <i>value</i> as your AppVirality App key:
+2) Open the <b>AndroidManifest.xml</b> file of your project, add a <i>meta-data</i> element to the <i>application</i> element, with <i>name</i> as <b>com.appvirality.sdk.AppViralityApiKey</b> and <i>value</i> as your AppVirality App key:
 
-```java
+<pre><code>
 <application android:label="@string/app_name" ...>
     ...
     <meta-data
@@ -38,6 +38,6 @@ dependencies {
             android:value="02e1r5e99b94f56t69f42a32a00d2e7ff" />
     ...
 </application>
-```
+</code></pre>
 
 NOTE: Don't forget to replace the key "02e1r5e99b94f56t69f42a32a00d2e7ff" with your App Key.
