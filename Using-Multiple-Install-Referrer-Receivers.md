@@ -17,7 +17,7 @@ Then, in your AndroidManifest.xml, you can refer to this class instead of Appvir
 
 <pre><code>
 &lt;receiver
-  android:name="<Your package name>.ManyInstallReferrerReceiver"
+  android:name=""<Your package name>".ManyInstallReferrerReceiver"
   android:exported="true"&gt;
   &lt;intent-filter&gt;
     &lt;action
