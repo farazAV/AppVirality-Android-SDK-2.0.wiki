@@ -5,6 +5,8 @@ To show a welcome screen use the following code blocks in your main activity
 Check if the user is not an existing user to display the welcome screen
 
 <pre><code>
+import com.appvirality.AppVirality;
+
 public class MainActivity extends AppCompatActivity {
 
 AppVirality appVirality;
