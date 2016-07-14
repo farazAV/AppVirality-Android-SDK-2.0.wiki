@@ -14,6 +14,7 @@ private static final int REG_SCREEN_REQ_CODE = 100;
 protected void onCreate(Bundle savedInstanceState) {
 
 ...
+AppVirality appVirality = AppVirality.getInstance();
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
