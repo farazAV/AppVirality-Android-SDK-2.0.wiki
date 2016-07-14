@@ -30,10 +30,10 @@ Get referrer details from the SDK and display welcome screen if the conditions i
 <pre><code>
 private void showWelcomeScreen() {
 appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
-            @Override
-            public void onReferrerDetailsReady(JSONObject referrerDetails) {
-                if (referrerDetails != null && appVirality.isReferredUser() && !appVirality.isExistingUser()) {
-                    if (!referrerDetails.optString("friend_reward_event").equalsIgnoreCase("Install")) {
+       @Override
+       public void onReferrerDetailsReady(JSONObject referrerDetails) {
+           if (referrerDetails != null && appVirality.isReferredUser() && !appVirality.isExistingUser()) {
+                if (!referrerDetails.optString("friend_reward_event").equalsIgnoreCase("Install")) {
                         appVirality.saveConversionEvent("Install", null, null, null, Constants.GrowthHackType.Word_of_Mouth, new AppVirality.ConversionEventListener() {
                             @Override
                             public void onResponse(boolean isSuccess, String message, String errorMsg) {
@@ -45,8 +45,8 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
                     intent.putExtra("referrer_details", referrerDetails.toString());
                     startActivityForResult(intent, REG_SCREEN_REQ_CODE);
                 }
-            }
-        });
+      }
+});
 }
 </code></pre>
 
