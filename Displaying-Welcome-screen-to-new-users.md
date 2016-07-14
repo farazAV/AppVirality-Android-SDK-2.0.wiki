@@ -1,0 +1,34 @@
+You can show a personalized welcome screen to the new users who install your app using someone's referral, displaying them the referrer's name, image and some welcome message describing the reward on install or signup.
+
+To show a welcome screen use the following code in your main activity
+
+<pre><code>
+@Override
+    protected void onCreate(Bundle savedInstanceState) {
+...
+if(!appVirality.isExistingUser()) {
+     showWelcomeScreen();
+}
+...
+}
+private void showWelcomeScreen() {
+appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
+            @Override
+            public void onReferrerDetailsReady(JSONObject referrerDetails) {
+                if (referrerDetails != null && appVirality.isReferredUser() && !appVirality.isExistingUser()) {
+                    if (!referrerDetails.optString("friend_reward_event").equalsIgnoreCase("Install")) {
+                        appVirality.saveConversionEvent("Install", null, null, null, Constants.GrowthHackType.Word_of_Mouth, new AppVirality.ConversionEventListener() {
+                            @Override
+                            public void onResponse(boolean isSuccess, String message, String errorMsg) {
+                                // isSuccess would be true with message if conversion event is successful, else would be false with errorMsg
+                            }
+                        });
+                    }
+                    Intent intent = new Intent(MainActivity.this, WelcomeScreenActivity.class);
+                    intent.putExtra("referrer_details", referrerDetails.toString());
+                    startActivityForResult(intent, REG_SCREEN_REQ_CODE);
+                }
+            }
+        });
+}
+</code></pre>
