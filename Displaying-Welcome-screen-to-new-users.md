@@ -11,21 +11,17 @@ public class MainActivity extends AppCompatActivity {
 
 AppVirality appVirality;
 private static final int REG_SCREEN_REQ_CODE = 100;
-...
 
 @Override
 protected void onCreate(Bundle savedInstanceState) {
 
-...
 appVirality = AppVirality.getInstance();
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
-...
 
 }
 
-...
 }
 </code></pre>
 
