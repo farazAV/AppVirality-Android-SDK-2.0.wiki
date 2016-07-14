@@ -34,17 +34,17 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
        public void onReferrerDetailsReady(JSONObject referrerDetails) {
            if (referrerDetails != null && appVirality.isReferredUser() && !appVirality.isExistingUser()) {
                 if (!referrerDetails.optString("friend_reward_event").equalsIgnoreCase("Install")) {
-                        appVirality.saveConversionEvent("Install", null, null, null, Constants.GrowthHackType.Word_of_Mouth, new AppVirality.ConversionEventListener() {
-                            @Override
-                            public void onResponse(boolean isSuccess, String message, String errorMsg) {
-                                // isSuccess would be true with message if conversion event is successful, else would be false with errorMsg
-                            }
-                        });
-                    }
-                    Intent intent = new Intent(MainActivity.this, WelcomeScreenActivity.class);
-                    intent.putExtra("referrer_details", referrerDetails.toString());
-                    startActivityForResult(intent, REG_SCREEN_REQ_CODE);
-                }
+                     appVirality.saveConversionEvent("Install", null, null, null, Constants.GrowthHackType.Word_of_Mouth, new AppVirality.ConversionEventListener() {
+                         @Override
+                         public void onResponse(boolean isSuccess, String message, String errorMsg) {
+                             // isSuccess would be true with message if conversion event is successful, else would be false with errorMsg
+                         }
+                    });
+              }
+              Intent intent = new Intent(MainActivity.this, WelcomeScreenActivity.class);
+              intent.putExtra("referrer_details", referrerDetails.toString());
+              startActivityForResult(intent, REG_SCREEN_REQ_CODE);
+          }
       }
 });
 }
