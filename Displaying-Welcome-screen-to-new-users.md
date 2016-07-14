@@ -2,7 +2,7 @@ You can show a personalized welcome screen to the new users who install your app
 
 To show a welcome screen use the following code blocks in your main activity
 
-Check if the user is not existing user to display welcome screen
+Check if the user is not an existing user to display the welcome screen
 
 <pre><code>
 public class MainActivity extends AppCompatActivity {
