@@ -1,6 +1,8 @@
 You can show a personalized welcome screen to the new users who install your app using someone's referral, displaying them the referrer's name, image and some welcome message describing the reward on install or signup.
 
-To show a welcome screen use the following code in your main activity
+To show a welcome screen use the following code blocks in your main activity
+
+Check if the user is not existing user to display welcome screen
 
 <pre><code>
 public class MainActivity extends AppCompatActivity {
@@ -22,6 +24,8 @@ if(!appVirality.isExistingUser()) {
 ...
 }
 </code></pre>
+
+Get referrer details from the SDK and display welcome screen if the conditions in the following code block are true
 
 <pre><code>
 private void showWelcomeScreen() {
@@ -45,6 +49,8 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
         });
 }
 </code></pre>
+
+In case the reward is on signup, show the registration or signup screen as the welcome screen closes
 
 <pre><code>
 @Override
