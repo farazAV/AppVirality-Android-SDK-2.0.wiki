@@ -2,7 +2,7 @@ You can show a personalized welcome screen to the new users who install your app
 
 To show a welcome screen use the following code in your main activity
 
-<pre><code>
+```java
 @Override
     protected void onCreate(Bundle savedInstanceState) {
 ...
@@ -31,4 +31,4 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
             }
         });
 }
-</code></pre>
+```java
