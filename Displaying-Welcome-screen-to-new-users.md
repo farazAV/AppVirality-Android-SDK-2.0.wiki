@@ -3,12 +3,20 @@ You can show a personalized welcome screen to the new users who install your app
 To show a welcome screen use the following code in your main activity
 
 <pre><code>
+public class MainActivity extends AppCompatActivity {
+
+private static final int REG_SCREEN_REQ_CODE = 100;
+...
+
 @Override
-    protected void onCreate(Bundle savedInstanceState) {
+protected void onCreate(Bundle savedInstanceState) {
 ...
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
+...
+}
+
 ...
 }
 </code></pre>
@@ -33,5 +41,15 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
                 }
             }
         });
+}
+</code></pre>
+
+<pre><code>
+@Override
+protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+     super.onActivityResult(requestCode, resultCode, data);
+     if (requestCode == REG_SCREEN_REQ_CODE && resultCode == RESULT_OK) {
+           showRegisterScreen();
+     }
 }
 </code></pre>
