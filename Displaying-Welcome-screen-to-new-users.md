@@ -45,7 +45,7 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
                 intent.putExtra("referrer_details", referrerDetails.toString());
                 startActivityForResult(intent, REG_SCREEN_REQ_CODE);
                 // Set the user as existing user after displaying the welcome screen, to
-                // avoid welcome screen getting displayed again and again
+                // avoid welcome screen getting displayed on subsequent launches
                 appVirality.setExistingUser();
            }
       }
