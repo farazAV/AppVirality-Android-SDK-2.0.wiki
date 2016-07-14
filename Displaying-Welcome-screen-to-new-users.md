@@ -7,6 +7,7 @@ Check if the user is not an existing user to display the welcome screen
 <pre><code>
 public class MainActivity extends AppCompatActivity {
 
+AppVirality appVirality;
 private static final int REG_SCREEN_REQ_CODE = 100;
 ...
 
@@ -14,7 +15,7 @@ private static final int REG_SCREEN_REQ_CODE = 100;
 protected void onCreate(Bundle savedInstanceState) {
 
 ...
-AppVirality appVirality = AppVirality.getInstance();
+appVirality = AppVirality.getInstance();
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
