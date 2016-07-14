@@ -40,11 +40,11 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
                              // isSuccess would be true with message if conversion event is successful, else would be false with errorMsg
                          }
                     });
-              }
-              Intent intent = new Intent(MainActivity.this, WelcomeScreenActivity.class);
-              intent.putExtra("referrer_details", referrerDetails.toString());
-              startActivityForResult(intent, REG_SCREEN_REQ_CODE);
-          }
+                }
+                Intent intent = new Intent(MainActivity.this, WelcomeScreenActivity.class);
+                intent.putExtra("referrer_details", referrerDetails.toString());
+                startActivityForResult(intent, REG_SCREEN_REQ_CODE);
+           }
       }
 });
 }
