@@ -10,11 +10,13 @@ private static final int REG_SCREEN_REQ_CODE = 100;
 
 @Override
 protected void onCreate(Bundle savedInstanceState) {
+
 ...
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
 ...
+
 }
 
 ...
@@ -51,5 +53,11 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
      if (requestCode == REG_SCREEN_REQ_CODE && resultCode == RESULT_OK) {
            showRegisterScreen();
      }
+}
+</code></pre>
+
+<pre><code>
+private void showRegisterScreen() {
+     startActivity(new Intent(MainActivity.this, RegistrationActivity.class));
 }
 </code></pre>
