@@ -25,7 +25,7 @@ if(!appVirality.isExistingUser()) {
 }
 </code></pre>
 
-Get referrer details from the SDK and display welcome screen if the conditions in the following code block are true
+Get referrer details from the SDK, if the conditions in the following code block are true save install event and display welcome screen
 
 <pre><code>
 private void showWelcomeScreen() {
