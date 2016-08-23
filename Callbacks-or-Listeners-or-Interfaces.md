@@ -9,4 +9,37 @@ Callback interface for when the "/checkforattribution" API finishes execution. T
 
 <H4>Public Methods</H4>
 
+```java
 void onResponse(JSONObject responseData, String errorMsg);
+```
+Callback method, called when the "/checkforattribution" API finishes execution. This will only be called if you have requested for the callback, passing a valid <i>CheckAttributionListener</i> instance while checking the attribution status for a user.
+
+<H4>Parameters</H4>
+
+* <b>responseData</b> - JSONObject. User attribution data returned by the API, null if the call fails
+```json
+{
+	"customUrl": "",
+	"customDomain": "",
+	"isExistingUser": true,
+	"hasReferrer": false,
+	"referrerCode": "",
+	"referrerName": "",
+	"profileImage": "",
+	"rewardType": "",
+	"friendReward": "",
+	"friendRewardUnit": "",
+	"friendRewardEvent": "",
+	"friendIncentiveDesc": "",
+	"welcomeMessage": "",
+	"offerTitleColor": "",
+	"campaignBGColor": "",
+	"offerDescriptionColor": "",
+	"attributionSetting": "1",
+	"isReferrerConfirmed": false,
+	"success": true,
+	"statusCode": 0,
+	"Message": ""
+}
+```
+* <b>errorMsg</b> - String. Error message, if the API call gets failed; else NULL
