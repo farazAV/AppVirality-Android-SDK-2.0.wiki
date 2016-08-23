@@ -6,6 +6,7 @@ INDEX
 ----------------------
 
 1. [CheckAttributionListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-checkattributionlistener)
+2. [AppViralitySessionInitListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-appviralitysessioninitlistener)
 
 1. CheckAttributionListener
 ----------------------
@@ -73,6 +74,7 @@ The callback returns a bunch of details about the user, like:
 * <b>responseData</b> - JSONObject. User attribution data returned by the API, null if the call fails
 ```json
 {
+	"userKey": "be42297e425641acbb9ee01d8ef817f8",
 	"customUrl": "",
 	"customDomain": "",
 	"isExistingUser": true,
@@ -96,4 +98,4 @@ The callback returns a bunch of details about the user, like:
 	"Message": ""
 }
 ```
-* <b>errorMsg</b> - String. Error message, if the API call gets failed; else NULL
+* <b>errorMsg</b> - String. Error message, if the initialization fails; else NULL
