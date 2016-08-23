@@ -6,7 +6,7 @@ INDEX
 ----------------------
 
 1. [CheckAttributionListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-checkattributionlistener)
-2. [AppViralitySessionInitListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-appviralitysessioninitlistener)
+2. [AppViralitySessionInitListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#2-appviralitysessioninitlistener)
 
 1. CheckAttributionListener
 ----------------------
