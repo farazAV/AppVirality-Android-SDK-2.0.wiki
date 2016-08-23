@@ -78,9 +78,9 @@ The callback returns a bunch of details about the user, like:
   "userKey": "19bbcd95cf5d4bf6ade8eb42fe7ef262",
   "customUrl": "",
   "customDomain": "",
-  "isExistingUser": false,    /* is user an existing user? */
-  "hasReferrer": true,        // user has a Referrer or not
-  "referrerCode": "avg-4",    // Referral code used by user 
+  "isExistingUser": false,
+  "hasReferrer": true,
+  "referrerCode": "avg-4",
   "referrerName": "peter.raj990%40gmail.com",
   "profileImage": "",
   "rewardType": "3",
@@ -88,14 +88,12 @@ The callback returns a bunch of details about the user, like:
   "friendRewardUnit": "Points",
   "friendRewardEvent": "Install",
   "friendIncentiveDesc": "",
-// Welcome message to be shown user on his 1st App Opening event
   "welcomeMessage":  "12+Points+from+peter.raj990%40gmail.com.+Create+an+account+and+claim+your+credit+on+DEVTESTAPP.",
-//color & graphics details for Referral Page
   "offerTitleColor": "#ffffff", 
   "campaignBGColor": "#e45335",
   "offerDescriptionColor": "#ffffff",
-  "attributionSetting": "1",   // Type of attribution: Referral Link + Code
-  "isReferrerConfirmed": true, // whether Referrer has been attributed or not || returns 'False' for 'Referral Code only' type attribution, till user enter Referrer code
+  "attributionSetting": "1",
+  "isReferrerConfirmed": true,
   "success": true,
   "statusCode": 0,
   "Message": ""
@@ -120,21 +118,21 @@ Callback method, called when the referrer details will be ready with the SDK. Th
 * <b>referrerDetails</b> - JSONObject. User attribution data returned by the API, null if the call fails
 ```json
 {
-"user_key":"a0316834884a4b1cb6aefcf77c9ffd18", // Referrer User Key
+"user_key":"a0316834884a4b1cb6aefcf77c9ffd18",
 "referrer_name":"avt",          
 "referral_code":"avt-19",
-"friend_reward":"5",          // Friend Reward/Incentive Amount
-"friend_reward_unit":"coins", // Friend Reward/Incentive UNIT
-"referrer_image_url":"",      // Referrer Image URL, if any
+"friend_reward":"5",
+"friend_reward_unit":"coins",
+"referrer_image_url":"",
 "reward_type":"3",  
 "user_email":"",
 "offer_title_color":"#008000",
 "offer_desc_color":"#ffff00",
 "campaign_bg_color":"#ffff00",
 "is_reward_exists":true,
-"friend_reward_event":"Install",  // Reward or Incentivization Event 
-"welcome_message":"5 coins from avt. Create an account and claim your credit on AppViralityDemoApp.",   // welcome message as setup on the AppVirality Dashboard for app
-"attribution_setting":"1", // Referral Attribution Setting: (Referral Link + Code)
+"friend_reward_event":"Install",
+"welcome_message":"5 coins from avt. Create an account and claim your credit on AppViralityDemoApp.",
+"attribution_setting":"1",
 "attribution_confirmed":true
 }
 ```
