@@ -48,3 +48,51 @@ Callback method, called when the "/checkforattribution" API finishes execution. 
 }
 ```
 * <b>errorMsg</b> - String. Error message, if the API call gets failed; else NULL
+
+2. AppViralitySessionInitListener
+----------------------
+
+Callback interface, for when the AppVirality SDK initialization API finishes execution. This interface is used to receive a callback while initializing the AppVirality SDK.
+
+<H4>Public Methods</H4>
+
+```java
+void onInitFinished(boolean isInitialized, JSONObject responseData, String errorMsg);
+```
+Callback method, called when the AppVirality SDK initialization API finishes execution. This will only be called if you have requested for the callback, passing a valid <i>AppViralitySessionInitListener</i> instance while initializing the SDK. 
+The callback returns a bunch of details about the user, like:
+* User Key (most important among all other details)
+* Whether user has a Referrer
+* Is an Existing User or not
+* Reward type for the user
+
+<H4>Parameters</H4>
+
+* <b>isInitialized</b> - boolean. True, if the SDK gets initialized successfully; else False
+* <b>responseData</b> - JSONObject. User attribution data returned by the API, null if the call fails
+```json
+{
+	"customUrl": "",
+	"customDomain": "",
+	"isExistingUser": true,
+	"hasReferrer": false,
+	"referrerCode": "",
+	"referrerName": "",
+	"profileImage": "",
+	"rewardType": "",
+	"friendReward": "",
+	"friendRewardUnit": "",
+	"friendRewardEvent": "",
+	"friendIncentiveDesc": "",
+	"welcomeMessage": "",
+	"offerTitleColor": "",
+	"campaignBGColor": "",
+	"offerDescriptionColor": "",
+	"attributionSetting": "1",
+	"isReferrerConfirmed": false,
+	"success": true,
+	"statusCode": 0,
+	"Message": ""
+}
+```
+* <b>errorMsg</b> - String. Error message, if the API call gets failed; else NULL
