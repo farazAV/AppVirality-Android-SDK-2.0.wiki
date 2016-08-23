@@ -7,6 +7,7 @@ INDEX
 
 1. [CheckAttributionListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-checkattributionlistener)
 2. [AppViralitySessionInitListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#2-appviralitysessioninitlistener)
+3. [ReferrerDetailsReadyListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#2-referrerdetailsreadylistener)
 
 1. CheckAttributionListener
 ----------------------
@@ -99,3 +100,39 @@ The callback returns a bunch of details about the user, like:
 }
 ```
 * <b>errorMsg</b> - String. Error message, if the initialization fails; else NULL
+
+3. ReferrerDetailsReadyListener
+----------------------
+
+Callback interface for notifying when the referrer details are ready. This interface is used to receive a callback when the referrer details will be ready, returning the referrer details with the callback.
+
+<H4>Public Methods</H4>
+
+```java
+void onReferrerDetailsReady(JSONObject referrerDetails);
+```
+Callback method, called when the referrer details will be ready with the SDK. This will only be called if you have requested for the callback, passing a valid <i>ReferrerDetailsReadyListener</i> instance while invoking the SDK method to get the referrer details.
+
+<H4>Parameters</H4>
+
+* <b>referrerDetails</b> - JSONObject. User attribution data returned by the API, null if the call fails
+```json
+{
+"user_key":"a0316834884a4b1cb6aefcf77c9ffd18", // Referrer User Key
+"referrer_name":"avt",          
+"referral_code":"avt-19",
+"friend_reward":"5",          // Friend Reward/Incentive Amount
+"friend_reward_unit":"coins", // Friend Reward/Incentive UNIT
+"referrer_image_url":"",      // Referrer Image URL, if any
+"reward_type":"3",  
+"user_email":"",
+"offer_title_color":"#008000",
+"offer_desc_color":"#ffff00",
+"campaign_bg_color":"#ffff00",
+"is_reward_exists":true,
+"friend_reward_event":"Install",  // Reward or Incentivization Event 
+"welcome_message":"5 coins from avt. Create an account and claim your credit on AppViralityDemoApp.",   // welcome message as setup on the AppVirality Dashboard for app
+"attribution_setting":"1", // Referral Attribution Setting: (Referral Link + Code)
+"attribution_confirmed":true
+}
+```
