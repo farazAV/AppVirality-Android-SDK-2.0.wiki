@@ -7,7 +7,8 @@ INDEX
 
 1. [CheckAttributionListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-checkattributionlistener)
 2. [AppViralitySessionInitListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#2-appviralitysessioninitlistener)
-3. []
+3. [ReferrerDetailsReadyListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#3-referrerdetailsreadylistener)
+4. [CampaignDetailsReadyListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#4-campaigndetailsreadylistener)
 
 1. CheckAttributionListener
 ----------------------
@@ -136,3 +137,22 @@ Callback method, called when the referrer details will be ready with the SDK. Th
 "attribution_confirmed":true
 }
 ```
+
+4. CampaignDetailsReadyListener
+----------------------
+
+Callback interface for getting the campaign details. This interface is used to receive a callback when the campaign details will be ready, returning the campaign details with the callback.
+
+<H4>Public Methods</H4>
+
+```java
+void onCampaignDetailsReady(ArrayList<CampaignDetail> campaignDetails, boolean refreshImages, String errorMsg);
+```
+Callback method, called when the campaign details will be ready with the SDK. This will only be called if you have requested for the callback, passing a valid <i>CampaignDetailsReadyListener</i> instance while invoking the SDK method to get the campaign details.
+
+<H4>Parameters</H4>
+
+* <b>campaignDetails</b> - ArrayList<CampaignDetail>.Array list of CampaignDetail class objects, which contains various campaign related data like campaignId, campaignTitle, etc
+* <b>refreshImages</b> - boolean. True, if Word of Mouth campaign details are changed ; else False
+<b>NOTE: </b>You must download all the Word of Mouth campaign images whenever you get this as True, as it would be provided only once on campaign details change
+* <b>errorMsg</b> - String. Error message, if the initialization fails; else NULL
