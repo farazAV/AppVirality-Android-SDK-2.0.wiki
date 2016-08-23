@@ -7,4 +7,5 @@ Below is a full list of interfaces provided by the AppVirality SDK, you can chec
 
 Callback interface for when the "/checkforattribution" API finishes execution. This interface is used to receive a callback while checking the attribution status for the user.
 
-<H6>Public Methods</H6>
+<H4>Public Methods</H4>
+----------------------
