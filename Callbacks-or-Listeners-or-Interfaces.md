@@ -59,7 +59,8 @@ Callback interface, for when the AppVirality SDK initialization API finishes exe
 ```java
 void onInitFinished(boolean isInitialized, JSONObject responseData, String errorMsg);
 ```
-Callback method, called when the AppVirality SDK initialization API finishes execution. This will only be called if you have requested for the callback, passing a valid <i>AppViralitySessionInitListener</i> instance while initializing the SDK. 
+Callback method, called when the AppVirality SDK initialization API finishes execution. This will only be called if you have requested for the callback, passing a valid <i>AppViralitySessionInitListener</i> instance while initializing the SDK.  
+
 The callback returns a bunch of details about the user, like:
 * User Key (most important among all other details)
 * Whether user has a Referrer
