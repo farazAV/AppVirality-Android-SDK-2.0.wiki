@@ -75,28 +75,30 @@ The callback returns a bunch of details about the user, like:
 * <b>responseData</b> - JSONObject. User attribution data returned by the API, null if the call fails
 ```json
 {
-	"userKey": "be42297e425641acbb9ee01d8ef817f8",
-	"customUrl": "",
-	"customDomain": "",
-	"isExistingUser": true,
-	"hasReferrer": false,
-	"referrerCode": "",
-	"referrerName": "",
-	"profileImage": "",
-	"rewardType": "",
-	"friendReward": "",
-	"friendRewardUnit": "",
-	"friendRewardEvent": "",
-	"friendIncentiveDesc": "",
-	"welcomeMessage": "",
-	"offerTitleColor": "",
-	"campaignBGColor": "",
-	"offerDescriptionColor": "",
-	"attributionSetting": "1",
-	"isReferrerConfirmed": false,
-	"success": true,
-	"statusCode": 0,
-	"Message": ""
+  "userKey": "19bbcd95cf5d4bf6ade8eb42fe7ef262",
+  "customUrl": "",
+  "customDomain": "",
+  "isExistingUser": false,    /* is user an existing user? */
+  "hasReferrer": true,        // user has a Referrer or not
+  "referrerCode": "avg-4",    // Referral code used by user 
+  "referrerName": "peter.raj990%40gmail.com",
+  "profileImage": "",
+  "rewardType": "3",
+  "friendReward": "12",
+  "friendRewardUnit": "Points",
+  "friendRewardEvent": "Install",
+  "friendIncentiveDesc": "",
+// Welcome message to be shown user on his 1st App Opening event
+  "welcomeMessage":  "12+Points+from+peter.raj990%40gmail.com.+Create+an+account+and+claim+your+credit+on+DEVTESTAPP.",
+//color & graphics details for Referral Page
+  "offerTitleColor": "#ffffff", 
+  "campaignBGColor": "#e45335",
+  "offerDescriptionColor": "#ffffff",
+  "attributionSetting": "1",   // Type of attribution: Referral Link + Code
+  "isReferrerConfirmed": true, // whether Referrer has been attributed or not || returns 'False' for 'Referral Code only' type attribution, till user enter Referrer code
+  "success": true,
+  "statusCode": 0,
+  "Message": ""
 }
 ```
 * <b>errorMsg</b> - String. Error message, if the initialization fails; else NULL
