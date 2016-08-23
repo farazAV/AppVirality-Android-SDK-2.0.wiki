@@ -5,7 +5,7 @@ Below is a full list of interfaces provided by the AppVirality SDK, you can chec
 INDEX
 ----------------------
 
-1. [CheckAttributionListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-CheckAttributionListener)
+1. [CheckAttributionListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#1-checkattributionlistener)
 
 1. CheckAttributionListener
 ----------------------
