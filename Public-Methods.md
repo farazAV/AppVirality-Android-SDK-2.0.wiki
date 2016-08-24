@@ -17,7 +17,6 @@ INDEX
 
 1. getInstance
 ----------------------
-
 ```java
 static AppVirality getInstance(Context context)
 ```
