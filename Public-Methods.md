@@ -8,13 +8,14 @@ Use the following code to instantiate the <i>AppVirality</i> class:
 AppVirality appVirality = AppVirality.getInstance(this);
 ```
 
-<b>NOTE: </b><i>As AppVirality</i> class uses singleton format, you can use the same above code to retrieve the its instance throughout your app.
+<b>NOTE: </b>As <i>AppVirality</i> class uses singleton format, you can use the same above code to retrieve the its instance throughout your app.
 
 Below is a full list of public methods provided by the AppVirality SDK, you can check them out to know their use case, return type and input parameters:
 
 INDEX
 ----------------------
 
-1. ```java
+1. getInstance
+```java
 static AppVirality getInstance(Context context)
 ```
