@@ -15,7 +15,7 @@ Below is a full list of public methods provided by the AppVirality SDK, you can 
 INDEX
 ----------------------
 1. [getInstance(Context context)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#1-getinstance)
-2. [checkAttribution](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#2-checkattribution)
+2. [checkAttribution(CheckAttributionListener checkAttributionListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#2-checkattribution)
 
 1. getInstance
 ----------------------
@@ -39,4 +39,32 @@ Calls "/checkforattribution" API to check the attribution status for a user.
 
 <H4>Parameters</H4>
 
-* <b>checkAttributionListener</b> - <i>CheckAttributionListener</i>. CheckAttributionListener  instance to receive callback upon API execution.
+* <b>checkAttributionListener</b> - <i>CheckAttributionListener</i>. CheckAttributionListener  instance to get callback upon API execution.
+
+3. init
+----------------------
+```java
+void init(UserDetails userDetails, AppViralitySessionInitListener appViralitySessionInitListener)
+```
+
+Initializes the SDK. Calls the initialization APIs to get the user and referrer data. Use this method in the very first screen of your app so that all required data would be ready by the time your app transits to the main/home screen.
+
+<H4>Parameters</H4>
+
+* <b>userDetails</b> - <i>UserDetails</i>. UserDetails instance carrying the user data to be used for initialization.
+* <b>appViralitySessionInitListener</b> - <i>AppViralitySessionInitListener</i>. AppViralitySessionInitListener instance to get callback when initialization API finishes execution.
+
+4. recordImpressionsClicks
+----------------------
+```java
+void recordImpressionsClicks(String campaignId, boolean isImpression, boolean isClick)
+```
+
+Records impressions or clicks for a campaign. For ex, if a user launches the Word of Mouth campaign its an impression, if he/she clicks on social network to refer its a click.
+
+<H4>Parameters</H4>
+
+* <b>campaignId</b> - <i>String</i>. Id of the campaign for which to record the impression or click.
+* <b>isImpression</b> - <i>boolean</i>. True, if recording an impression ; else False.
+* <b>isClick</b> - <i>boolean</i>. True, if recording a click ; else False.
+
