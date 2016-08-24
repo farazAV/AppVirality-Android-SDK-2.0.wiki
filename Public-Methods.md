@@ -15,6 +15,7 @@ Below is a full list of public methods provided by the AppVirality SDK, you can 
 INDEX
 ----------------------
 1. [getInstance(Context context)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#1-getinstance)
+2. [checkAttribution](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#2-checkattribution)
 
 1. getInstance
 ----------------------
