@@ -112,6 +112,6 @@ This method is used to record conversion events. Standard conversion events incl
 * <b>event</b> - <i>String</i>. Name of the event to be recorded.
 * <b>transactionValue</b> - <i>String</i>. Transaction amount for the event if applicable ; else null.
 * <b>transactionUnit</b> - <i>String</i>. Transaction unit for the event if applicable ; else null.
-* <b>campaignId</b> - <i>String</i>. Id of the campaign for which recording event, required only if multiple campaigns exists for a growth hack ; else can be null.
+* <b>campaignId</b> - <i>String</i>. Id of the campaign for which recording event, required only if multiple campaigns exists for a growth hack else can be null.
 * <b>growthHackType</b> - <i>enum</i>. Type of growth hack for which recording event. Ex, Constants.GrowthHackType.Word_of_Mouth, Constants.GrowthHackType.Loyalty_Program, etc.
 * <b>conversionEventListener</b> - <i>ConversionEventListener</i>. ConversionEventListener instance if you want to get the callback after API execution ; else null.
