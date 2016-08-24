@@ -7,3 +7,5 @@ Use the following code to instantiate the <i>AppVirality</i> class:
 ```java
 AppVirality appVirality = AppVirality.getInstance(this);
 ```
+
+<b>NOTE: </b><i>As AppVirality</i> class uses singleton format, you can use the same above code to retrieve the its instance throughout your app.
