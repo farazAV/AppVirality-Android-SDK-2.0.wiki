@@ -27,3 +27,15 @@ Returns the <i>AppVirality</i> class singleton, instantiating it if not already 
 <H4>Parameters</H4>
 
 * <b>context</b> - Context. The context to instantiate the class.
+
+2. checkAttribution
+----------------------
+```java
+void checkAttribution(CheckAttributionListener checkAttributionListener)
+```
+
+Calls "/checkforattribution" API to check the attribution status for a user.
+
+<H4>Parameters</H4>
+
+* <b>checkAttributionListener</b> - <i>CheckAttributionListener</i>. CheckAttributionListener  instance to receive callback upon API execution.
