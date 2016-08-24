@@ -20,6 +20,7 @@ INDEX
 4. [recordImpressionsClicks(String campaignId, boolean isImpression, boolean isClick)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#4-recordimpressionsclicks)
 5. [submitReferralCode(String referralCode, SubmitReferralCodeListener submitReferralCodeListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#5-submitreferralcode)
 6. [updateAppUserInfo(UserDetails userDetails, UpdateUserInfoListener updateUserInfoListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#6-updateappuserinfo)
+7. [saveConversionEvent(String event, String transactionValue, String transactionUnit, String campaignId, Constants.GrowthHackType growthHackType, ConversionEventListener conversionEventListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#7-saveconversionevent)
 
 1. getInstance
 ----------------------
@@ -43,7 +44,7 @@ Calls "/checkforattribution" API to check the attribution status for a user and 
 
 <H4>Parameters</H4>
 
-* <b>checkAttributionListener</b> - <i>CheckAttributionListener</i>. CheckAttributionListener  instance to get callback upon API execution.
+* <b>checkAttributionListener</b> - <i>CheckAttributionListener</i>. CheckAttributionListener  instance to get the user and referrer data in the  callback after API execution.
 
 3. init
 ----------------------
@@ -56,7 +57,7 @@ Initializes the SDK. Calls the initialization APIs to get the user and referrer 
 <H4>Parameters</H4>
 
 * <b>userDetails</b> - <i>UserDetails</i>. UserDetails instance carrying the user data to be used for initialization.
-* <b>appViralitySessionInitListener</b> - <i>AppViralitySessionInitListener</i>. AppViralitySessionInitListener instance to get callback when initialization API finishes execution.
+* <b>appViralitySessionInitListener</b> - <i>AppViralitySessionInitListener</i>. AppViralitySessionInitListener instance if you want to get the callback after API execution ; else null.
 
 4. recordImpressionsClicks
 ----------------------
@@ -83,7 +84,7 @@ Submits the referrer's referral code to attribute a user, upon successful execut
 <H4>Parameters</H4>
 
 * <b>referralCode</b> - <i>String</i>. Referral code of the referrer.
-* <b>submitReferralCodeListener</b> - <i>SubmitReferralCodeListener</i>. SubmitReferralCodeListener instance to get the callback after API execution.
+* <b>submitReferralCodeListener</b> - <i>SubmitReferralCodeListener</i>. SubmitReferralCodeListener instance if you want to get the callback after API execution ; else null.
 
 6. updateAppUserInfo
 ----------------------
@@ -96,17 +97,21 @@ This method is used to update various user related data like username, address, 
 <H4>Parameters</H4>
 
 * <b>userDetails</b> - <i>UserDetails</i>. UserDetails instance carrying the user data to be updated.
-* <b>updateUserInfoListener</b> - <i>UpdateUserInfoListener</i>. UpdateUserInfoListener instance to get the callback after API execution.
+* <b>updateUserInfoListener</b> - <i>UpdateUserInfoListener</i>. UpdateUserInfoListener instance if you want to get the callback after API execution ; else null.
 
-7. updateAppUserInfo
+7. saveConversionEvent
 ----------------------
 ```java
-void updateAppUserInfo(UserDetails userDetails, UpdateUserInfoListener updateUserInfoListener)
+void saveConversionEvent(String event, String transactionValue, String transactionUnit, String campaignId, Constants.GrowthHackType growthHackType, ConversionEventListener conversionEventListener)
 ```
 
-This method is used to update various user related data like username, address, push token, etc. First create a <i>UserDetails</i> class instance and set the user data you want to update using its setter methods, then pass that instance in this method.
+This method is used to record conversion events. Standard conversion events include <i>install</i>, <i>signup</i> and <i>transaction</i>, apart from these you can also record any custom event for which you may want to reward the user. Recording conversion events are very critical for rewarding a user, reward for an event shall only be given after it gets recorded.
 
 <H4>Parameters</H4>
 
-* <b>userDetails</b> - <i>UserDetails</i>. UserDetails instance carrying the user data to be updated.
-* <b>updateUserInfoListener</b> - <i>UpdateUserInfoListener</i>. UpdateUserInfoListener instance to get the callback after API execution.
+* <b>event</b> - <i>String</i>. Name of the event to be recorded.
+* <b>transactionValue</b> - <i>String</i>. Transaction amount for the event if applicable ; else null.
+* <b>transactionUnit</b> - <i>String</i>. Transaction unit for the event if applicable ; else null.
+* <b>campaignId</b> - <i>String</i>. Id of the campaign for which recording event, required only if multiple campaigns exists for a growth hack ; else can be null.
+* <b>growthHackType</b> - <i>enum</i>. Type of growth hack for which recording event. Ex, Constants.GrowthHackType.Word_of_Mouth, Constants.GrowthHackType.Loyalty_Program, etc.
+* <b>conversionEventListener</b> - <i>ConversionEventListener</i>. ConversionEventListener instance if you want to get the callback after API execution ; else null.
