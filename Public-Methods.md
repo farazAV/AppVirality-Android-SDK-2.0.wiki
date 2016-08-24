@@ -20,3 +20,9 @@ INDEX
 ```java
 static AppVirality getInstance(Context context)
 ```
+
+Returns the <i>AppVirality</i> class singleton, instantiating it if not already instantiated.
+
+<H4>Parameters</H4>
+
+* <b>context</b> - Context. The context to instantiate the class.
