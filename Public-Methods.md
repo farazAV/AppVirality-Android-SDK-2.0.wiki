@@ -16,6 +16,10 @@ INDEX
 ----------------------
 1. [getInstance(Context context)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#1-getinstance)
 2. [checkAttribution(CheckAttributionListener checkAttributionListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#2-checkattribution)
+3. [init(UserDetails userDetails, AppViralitySessionInitListener appViralitySessionInitListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#3-init)
+4. [recordImpressionsClicks(String campaignId, boolean isImpression, boolean isClick)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#4-recordimpressionsclicks)
+5. [submitReferralCode(String referralCode, SubmitReferralCodeListener submitReferralCodeListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#5-submitreferralcode)
+6. [updateAppUserInfo(UserDetails userDetails, UpdateUserInfoListener updateUserInfoListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#6-updateappuserinfo)
 
 1. getInstance
 ----------------------
@@ -23,7 +27,7 @@ INDEX
 static AppVirality getInstance(Context context)
 ```
 
-Returns the <i>AppVirality</i> class singleton, instantiating it if not already instantiated.
+Returns the <i>AppVirality</i> class singleton, instantiating it if not already instantiated. Include this method in the very first screen of your app so that the SDK would be ready to use by the time your app transits to the main screen.
 
 <H4>Parameters</H4>
 
@@ -35,7 +39,7 @@ Returns the <i>AppVirality</i> class singleton, instantiating it if not already 
 void checkAttribution(CheckAttributionListener checkAttributionListener)
 ```
 
-Calls "/checkforattribution" API to check the attribution status for a user.
+Calls "/checkforattribution" API to check the attribution status for a user and returns the response in the callback. This method can be used to check if the user is an existing user, referred user, etc.
 
 <H4>Parameters</H4>
 
@@ -47,7 +51,7 @@ Calls "/checkforattribution" API to check the attribution status for a user.
 void init(UserDetails userDetails, AppViralitySessionInitListener appViralitySessionInitListener)
 ```
 
-Initializes the SDK. Calls the initialization APIs to get the user and referrer data. Use this method in the very first screen of your app so that all required data would be ready by the time your app transits to the main/home screen.
+Initializes the SDK. Calls the initialization APIs to get the user and referrer data. First create a <i>UserDetails</i> class instance and set the user data using its setter methods, then pass that instance in this method. Use this method in the very first screen of your app so that all required data would be ready by the time your app transits to the main/home screen.
 
 <H4>Parameters</H4>
 
@@ -68,3 +72,41 @@ Records impressions or clicks for a campaign. For ex, if a user launches the Wor
 * <b>isImpression</b> - <i>boolean</i>. True, if recording an impression ; else False.
 * <b>isClick</b> - <i>boolean</i>. True, if recording a click ; else False.
 
+5. submitReferralCode
+----------------------
+```java
+void submitReferralCode(String referralCode, SubmitReferralCodeListener submitReferralCodeListener)
+```
+
+Submits the referrer's referral code to attribute a user, upon successful execution the user will be attributed to the referrer whose referral code is passed in this method.
+
+<H4>Parameters</H4>
+
+* <b>referralCode</b> - <i>String</i>. Referral code of the referrer.
+* <b>submitReferralCodeListener</b> - <i>SubmitReferralCodeListener</i>. SubmitReferralCodeListener instance to get the callback after API execution.
+
+6. updateAppUserInfo
+----------------------
+```java
+void updateAppUserInfo(UserDetails userDetails, UpdateUserInfoListener updateUserInfoListener)
+```
+
+This method is used to update various user related data like username, address, push token, etc. First create a <i>UserDetails</i> class instance and set the user data you want to update using its setter methods, then pass that instance in this method.
+
+<H4>Parameters</H4>
+
+* <b>userDetails</b> - <i>UserDetails</i>. UserDetails instance carrying the user data to be updated.
+* <b>updateUserInfoListener</b> - <i>UpdateUserInfoListener</i>. UpdateUserInfoListener instance to get the callback after API execution.
+
+7. updateAppUserInfo
+----------------------
+```java
+void updateAppUserInfo(UserDetails userDetails, UpdateUserInfoListener updateUserInfoListener)
+```
+
+This method is used to update various user related data like username, address, push token, etc. First create a <i>UserDetails</i> class instance and set the user data you want to update using its setter methods, then pass that instance in this method.
+
+<H4>Parameters</H4>
+
+* <b>userDetails</b> - <i>UserDetails</i>. UserDetails instance carrying the user data to be updated.
+* <b>updateUserInfoListener</b> - <i>UpdateUserInfoListener</i>. UpdateUserInfoListener instance to get the callback after API execution.
