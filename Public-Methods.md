@@ -34,6 +34,10 @@ Returns the <i>AppVirality</i> class singleton, instantiating it if not already 
 
 * <b>context</b> - Context. The context to instantiate the class.
 
+<H4>Returns</H4>
+
+* <i>AppVirality</i>. AppVirality class 
+
 2. checkAttribution
 ----------------------
 ```java
@@ -69,7 +73,7 @@ Records impressions or clicks for a campaign. For ex, if a user launches the Wor
 
 <H4>Parameters</H4>
 
-* <b>campaignId</b> - <i>String</i>. Id of the campaign for which to record the impression or click.
+* <b>campaignId</b> - <i>String</i>. Campaign Id for which to record the impression or click.
 * <b>isImpression</b> - <i>boolean</i>. True, if recording an impression ; else False.
 * <b>isClick</b> - <i>boolean</i>. True, if recording a click ; else False.
 
@@ -112,6 +116,162 @@ This method is used to record conversion events. Standard conversion events incl
 * <b>event</b> - <i>String</i>. Name of the event to be recorded.
 * <b>transactionValue</b> - <i>String</i>. Transaction amount for the event if applicable ; else null.
 * <b>transactionUnit</b> - <i>String</i>. Transaction unit for the event if applicable ; else null.
-* <b>campaignId</b> - <i>String</i>. Id of the campaign for which recording event, required only if multiple campaigns exists for a growth hack else can be null.
+* <b>campaignId</b> - <i>String</i>. Campaign Id for which to record the event, required only if multiple campaigns exists for a growth hack else can be null.
 * <b>growthHackType</b> - <i>enum</i>. Type of growth hack for which recording event. Ex, Constants.GrowthHackType.Word_of_Mouth, Constants.GrowthHackType.Loyalty_Program, etc.
 * <b>conversionEventListener</b> - <i>ConversionEventListener</i>. ConversionEventListener instance if you want to get the callback after API execution ; else null.
+
+8. getCampaignTerms
+----------------------
+```java
+void getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)
+```
+
+Used to get the terms and conditions for a campaign. It calls the "/campaignterms" API and passes back the fetched terms and conditions in the callback.
+
+<H4>Parameters</H4>
+
+* <b>campaignId</b> - <i>String</i>. Campaign Id for which to fetch the terms and conditions.
+* <b>campaignTermsListener</b> - <i>CampaignTermsListener</i>. CampaignTermsListener instance to get the campaign's terms and conditions in the callback.
+
+9. customizeReferralCode
+----------------------
+```java
+void customizeReferralCode(String referralCode, CustomizeRefCodeListener customizeRefCodeListener)
+```
+
+Requests the "/customizereferralcode" API to customize the referral code for a user. Use <b>customizeRefCodeListener</b> to know if the referral code got changed and update it in the campaign details in your app. 
+
+<H4>Parameters</H4>
+
+* <b>referralCode</b> - <i>String</i>. New referral code.
+* <b>customizeRefCodeListener</b> - <i>CustomizeRefCodeListener</i>. CustomizeRefCodeListener instance to get the callback after API execution, and to know if the referral code got changed or not.
+
+10. getUserRewardDetail
+----------------------
+```java
+void getUserRewardDetail(String campaignId, UserBalanceListener userBalanceListener)
+```
+
+Used to get the reward data for a user. It calls the "/getuserbalance" API to fetch the user balance and passes it back in the callback. 
+
+<H4>Parameters</H4>
+
+* <b>campaignId</b> - <i>String</i>. Campaign Id for which to get the reward data.
+* <b>userBalanceListener</b> - <i>UserBalanceListener</i>. UserBalanceListener instance to get the reward data in the callback.
+
+11. getUserCoupons
+----------------------
+```java
+void getUserCoupons(UserCouponsListener userCouponsListener)
+```
+
+This method is used to get the coupons for a user. It calls the "/getusercoupons" API to fetch the user coupons data and passes it back in the callback. 
+
+<H4>Parameters</H4>
+
+* <b>userCouponsListener</b> - <i>UserCouponsListener</i>. UserCouponsListener instance to get the user coupons data in the callback.
+
+12. getCouponPools
+----------------------
+```java
+void getCouponPools(String campaignId, CouponPoolsListener couponPoolsListener)
+```
+
+This method is used to get the coupons pools from which the user could redeem coupons. It calls the "/getcouponpools" API to fetch the coupon pools data and passes it back in the callback. 
+
+<H4>Parameters</H4>
+
+* <b>campaignId</b> - <i>String</i>. Campaign Id for which to get the coupon pools data. Required, if want to get the coupon pools data for some particular campaign ; else null to get all coupon pools data for an app.
+* <b>couponPoolsListener</b> - <i>CouponPoolsListener</i>. CouponPoolsListener instance to get the coupon pools data in the callback.
+
+13. redeemFromPool
+----------------------
+```java
+void redeemFromPool(String poolId, CouponRedeemListener couponRedeemListener)
+```
+
+This method is used to redeem a coupon from some coupon pool. It calls the "/redeemrewards" API to redeem the coupon. 
+
+<H4>Parameters</H4>
+
+* <b>poolId</b> - <i>String</i>. Coupon pool Id from which to redeem the coupon.
+* <b>couponRedeemListener</b> - <i>CouponRedeemListener</i>. CouponRedeemListener instance if you want to get the callback after API execution ; else null.
+
+14. getFriends
+----------------------
+```java
+void getFriends(GetFriendsListener getFriendsListener)
+```
+
+This method is used to get the user's friends. It calls the "/getfriendslist" API to fetch the friends data and passes it back in the callback. 
+
+<H4>Parameters</H4>
+
+* <b>getFriendsListener</b> - <i>GetFriendsListener</i>. GetFriendsListener instance to get the friends data in the callback.
+
+15. recordProductAttribution
+----------------------
+```java
+void recordProductAttribution(String clickId, ProductAttributionListener productAttributionListener)
+```
+
+This method is used to record the attribution for a shared product. It calls the "/recordproductattribution" API to attribute share to the user who shared the product.
+
+<H4>Parameters</H4>
+
+* <b>clickId</b> - <i>String</i>. Click Id from intent extras when someone clicks on the shared product deep link.
+* <b>productAttributionListener</b> - <i>ProductAttributionListener</i>. ProductAttributionListener instance to get the API response in the callback.
+
+16. getReferrerDetails
+----------------------
+```java
+void getReferrerDetails(ReferrerDetailsReadyListener referrerDetailsReadyListener)
+```
+
+This method is used to get the referrer and user details from the SDK. If the details are already available with the SDK it will pass them back in the callback ; else will be passed after SDK gets the details from some API response.
+
+<H4>Parameters</H4>
+
+* <b>referrerDetailsReadyListener</b> - <i>ReferrerDetailsReadyListener</i>. ReferrerDetailsReadyListener instance to get the referrer details in the callback.
+
+17. getCampaigns
+----------------------
+```java
+void getCampaigns(Constants.GrowthHackType growthHackType, CampaignDetailsListener campaignDetailsListener)
+```
+
+This method is used to get the active campaign details. If the details are already available with the SDK it will pass them back in the callback ; else will be passed after fetching from the server. When in Test Mode, each call to this method will invoke a call to "/getcampaign" API to refresh campaign details whereas in Live Mode it refreshes the campaign details if the details were last fetched more than half hour before.
+
+<H4>Parameters</H4>
+
+* <b>growthHackType</b> - <i>enum</i>. Type of growth hack for which to get campaign details. Ex, Constants.GrowthHackType.Word_of_Mouth, Constants.GrowthHackType.Loyalty_Program, etc. Required, if you want to get campaign details for some particular growth hack type ; else null to get all active campaign details.
+* <b>campaignDetailsListener</b> - <i>CampaignDetailsListener</i>. CampaignDetailsListener instance to get the campaign details in the callback.
+
+18. checkUserTargeting
+----------------------
+```java
+boolean checkUserTargeting(CampaignDetail campaignDetail, boolean isMiniNotification)
+```
+
+This method is used to check the user targeting conditions as set on dashboard. Use this method to check if the user targeting conditions satisfy before showing popup or notification prompting user to launch growth hack.
+
+<H4>Parameters</H4>
+
+* <b>campaignDetail</b> - <i>CampaignDetail</i>. Campaign details for the campaign for which you want to show the launch popup or notification.
+* <b>isMiniNotification</b> - <i>boolean</i>. True if you want to show mini notification ; else False for popup.
+
+<H4>Returns</H4>
+
+* <i>boolean</i>. True, if the user targeting conditions satisfy ; else False.
+
+19. saveRemindLater
+----------------------
+```java
+void saveRemindLater(CampaignDetail campaignDetail)
+```
+
+It just records a click on "Remind Later" option from some popup to launch the growth hack. It is particularly needed to meet the user targeting conditions like when to show the popup again if user chooses to remind later.
+
+<H4>Parameters</H4>
+
+* <b>campaignDetail</b> - <i>CampaignDetail</i>. Campaign details for the campaign for which the user chose to remind later.
