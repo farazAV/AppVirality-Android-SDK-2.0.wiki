@@ -36,7 +36,7 @@ Returns the <i>AppVirality</i> class singleton, instantiating it if not already 
 
 <H4>Returns</H4>
 
-* <i>AppVirality</i>. AppVirality class 
+* <i>AppVirality</i>. AppVirality class singleton.
 
 2. checkAttribution
 ----------------------
