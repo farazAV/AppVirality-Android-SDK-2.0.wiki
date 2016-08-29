@@ -405,15 +405,38 @@ This method is used to set the referrer information received in the INSTALL_REFE
 * <b>context</b> - <i>Context</i>. Details of the campaign for which the user is inviting.
 * <b>referrer</b> - <i>String</i>. Data received in <i>referrer</i> parameter in the INSTALL_REFERRER broadcast.
 
-31. setReferrerKey
+31. hasProductSharingReward
 ----------------------
 ```java
-static void setReferrerKey(Context context, String referrer)
+boolean hasProductSharingReward(String sku, String category, int price)
 ```
 
-This method is used to set the referrer information received in the INSTALL_REFERRER broadcast when a user will download the app from play store.
+This method is used to check if reward exists on a product under product sharing campaign. Use this method to show/hide the product share option.
 
 <H4>Parameters</H4>
 
-* <b>context</b> - <i>Context</i>. Details of the campaign for which the user is inviting.
-* <b>referrer</b> - <i>String</i>. Data received in <i>referrer</i> parameter in the INSTALL_REFERRER broadcast.
+* <b>sku</b> - <i>String</i>. SKU of the product.
+* <b>category</b> - <i>String</i>. Category of the product.
+* <b>price</b> - <i>int</i>. Price of the product.
+
+<H4>Returns</H4>
+
+* <b>boolean</b> - True, if product has reward under product sharing campaign ; else False. 
+
+32. getProductSharingRewardMsg
+----------------------
+```java
+String getProductSharingRewardMsg(String sku, String category, int price)
+```
+
+This method is used to get a reward message under product sharing campaign to be shown to the user for sharing the product. It checks what reward exists for referrer and friend on a product and returns a dynamic reward message for the same.
+
+<H4>Parameters</H4>
+
+* <b>sku</b> - <i>String</i>. SKU of the product.
+* <b>category</b> - <i>String</i>. Category of the product.
+* <b>price</b> - <i>int</i>. Price of the product.
+
+<H4>Returns</H4>
+
+* <b>String</b> - Reward message, if at least one of referrer and friend has reward on sharing the product; else null. 
