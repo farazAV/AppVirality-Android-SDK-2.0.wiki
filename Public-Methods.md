@@ -21,6 +21,13 @@ INDEX
 5. [submitReferralCode(String referralCode, SubmitReferralCodeListener submitReferralCodeListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#5-submitreferralcode)
 6. [updateAppUserInfo(UserDetails userDetails, UpdateUserInfoListener updateUserInfoListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#6-updateappuserinfo)
 7. [saveConversionEvent(String event, String transactionValue, String transactionUnit, String campaignId, Constants.GrowthHackType growthHackType, ConversionEventListener conversionEventListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#7-saveconversionevent)
+8. [getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#8-getcampaignterms)
+9. [customizeReferralCode(String referralCode, CustomizeRefCodeListener customizeRefCodeListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#9-customizereferralcode)
+8. [getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#8-getcampaignterms)
+8. [getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#8-getcampaignterms)
+8. [getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#8-getcampaignterms)
+8. [getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#8-getcampaignterms)
+8. [getCampaignTerms(String campaignId, CampaignTermsListener campaignTermsListener)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#8-getcampaignterms)
 
 1. getInstance
 ----------------------
