@@ -257,7 +257,7 @@ This method is used to check the user targeting conditions as set on dashboard. 
 
 <H4>Parameters</H4>
 
-* <b>campaignDetail</b> - <i>CampaignDetail</i>. Campaign details for the campaign for which you want to show the launch popup or notification.
+* <b>campaignDetail</b> - <i>CampaignDetail</i>. Details of the campaign for which the launch popup or notification.
 * <b>isMiniNotification</b> - <i>boolean</i>. True if you want to show mini notification ; else False for popup.
 
 <H4>Returns</H4>
@@ -270,8 +270,150 @@ This method is used to check the user targeting conditions as set on dashboard. 
 void saveRemindLater(CampaignDetail campaignDetail)
 ```
 
-It just records a click on "Remind Later" option from some popup to launch the growth hack. It is particularly needed to meet the user targeting conditions like when to show the popup again if user chooses to remind later.
+It just records a click on "Remind Later" option from some popup to launch the growth hack. It is particularly needed to meet the user targeting conditions, for ex. when to show the popup again if user chooses to remind later.
 
 <H4>Parameters</H4>
 
-* <b>campaignDetail</b> - <i>CampaignDetail</i>. Campaign details for the campaign for which the user chose to remind later.
+* <b>campaignDetail</b> - <i>CampaignDetail</i>. Details of the campaign for which the user chose to remind later.
+
+20. isReferredUser
+----------------------
+```java
+boolean isReferredUser()
+```
+
+This method is used to know if the user is a referred user. It would be a referred user if the user has installed the app by clicking on some other user's referral link.
+
+<H4>Returns</H4>
+
+* <b>boolean</b> - True, if the user is a referred user ; else False.
+
+21. isExistingUser
+----------------------
+```java
+boolean isExistingUser()
+```
+
+This method is used to know if the user is an existing user. It would be an existing user if the user already existed before installing the app or if the app has just got updated.
+
+<H4>Returns</H4>
+
+* <b>boolean</b> - True, if the user is an existing user ; else False.
+
+22. setExistingUser
+----------------------
+```java
+void setExistingUser()
+```
+
+This method is used to mark a user as an existing user. Once you display welcome screen to the new user, mark that user as an existing user to avoid displaying welcome screen again and again.
+
+23. getReferrerRefCode
+----------------------
+```java
+String getReferrerRefCode()
+```
+
+This method is used to get the referrer's referral code. Referrer is the user on whose referral the user has installed the app. The referral code returned here shall be used to attribute the user to the referrer.
+
+<H4>Returns</H4>
+
+* <b>String</b> - Referral code of the referrer.
+
+24. getAttributionSetting
+----------------------
+```java
+String getAttributionSetting()
+```
+
+This method is used to get the type of attribution that your apps uses. This setting specifies how a new user shall be attributed to the referrer.
+
+<H4>Returns</H4>
+
+* <b>String</b> - Attribution setting for the app. Possible values are, 0 if the user can be attributed only via referral link, 1 if attribution can happen via referral link or referral code, 2 if attribution shall happen only via referral code. 
+
+25. isAttributionConfirmed
+----------------------
+```java
+boolean isAttributionConfirmed()
+```
+
+This method is used to check if the user has been attributed successfully to the referrer.
+
+<H4>Returns</H4>
+
+* <b>boolean</b> - True, if the user has been confirmed ; else False. 
+
+26. popUpShown
+----------------------
+```java
+void popUpShown(String campaignId)
+```
+
+Used to record whenever a popup or mini notification prompting to launch the growth hack is shown to the user. It is basically used by the SDK to meet the user targeting requirements, for ex. how many times to show the the popup, when to show again, etc. Use this method after displaying any such popup or mini notification to ensure that user targeting conditions work properly.
+
+<H4>Parameters</H4>
+
+* <b>campaignId</b> - <i>String</i>. Id of the campaign for which the popup or notification has been shown.
+
+27. copiedToClipboard
+----------------------
+```java
+void copiedToClipboard(CampaignDetail campaignDetail)
+```
+
+Used to record an invite event when a user copies his share link to share from outside the app.
+
+<H4>Parameters</H4>
+
+* <b>campaignDetail</b> - <i>CampaignDetail</i>. Details of the campaign whose share link is copied by the user.
+
+28. invokeInvite
+----------------------
+```java
+void invokeInvite(CampaignDetail campaignDetail, String packageName, ComponentName componentName, boolean isRewardExists, String productCode)
+```
+
+Used to record an invite event when a user invites someone to the growth hack campaign.
+
+<H4>Parameters</H4>
+
+* <b>campaignDetail</b> - <i>CampaignDetail</i>. Details of the campaign for which the user is inviting.
+* <b>packageName</b> - <i>String</i>. Package name of the app chosen for inviting.
+* <b>componentName</b> - <i>ComponentName</i>. Component name of the app chosen for inviting.
+* <b>isRewardExists</b> - <i>boolean</i>. True, if reward exists for the campaign ; else False.
+* <b>productCode</b> - <i>String</i>. Code of the product being shared if its a product sharing campaign ; else null.
+
+29. logout
+----------------------
+```java
+void logout()
+```
+
+Used to logout the current logged-in user. When invoked this method clears SDK data from the device, so that it can be used by some other user to login and participate in the growth hack campaigns. Use this method if your app supports login/logout feature so that multiple users with different email ids can use the same device.
+
+30. setReferrerKey
+----------------------
+```java
+static void setReferrerKey(Context context, String referrer)
+```
+
+This method is used to set the referrer information received in the INSTALL_REFERRER broadcast when a user will download the app from play store.
+
+<H4>Parameters</H4>
+
+* <b>context</b> - <i>Context</i>. Details of the campaign for which the user is inviting.
+* <b>referrer</b> - <i>String</i>. Data received in <i>referrer</i> parameter in the INSTALL_REFERRER broadcast.
+
+31. setReferrerKey
+----------------------
+```java
+static void setReferrerKey(Context context, String referrer)
+```
+
+This method is used to set the referrer information received in the INSTALL_REFERRER broadcast when a user will download the app from play store.
+
+<H4>Parameters</H4>
+
+* <b>context</b> - <i>Context</i>. Details of the campaign for which the user is inviting.
+* <b>referrer</b> - <i>String</i>. Data received in <i>referrer</i> parameter in the INSTALL_REFERRER broadcast.
