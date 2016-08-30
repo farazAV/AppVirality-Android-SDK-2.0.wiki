@@ -46,7 +46,9 @@ OR
 You can use the following style attributes to customize the growth hack screen. 
 
 <b>Refer Screen</b>  
-![Refer](http://b2.ge.tt/thumbnail/8XcBHsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png)
+<p align="center">
+  ![Refer](http://b2.ge.tt/thumbnail/8XcBHsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png)/>
+</p>
 
 <b>Earnings Screen</b>  
 ![Earnings](http://b2.ge.tt/thumbnail/8yfCIsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-13-07-40.png)
@@ -67,4 +69,3 @@ You can use the following style attributes to customize the growth hack screen.
 14. <b>av_show_custom_ref_code_bar</b> - <i>yes/no</i>. To set the visibility of customize referral code bar on Earnings screen.
 15. <b>av_show_friends_bar</b> - <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
 16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
-*** Gelloooo
