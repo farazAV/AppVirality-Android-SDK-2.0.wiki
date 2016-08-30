@@ -41,7 +41,7 @@ OR
 
 <i>AppViralityTheme</i> Style Attributes
 ------------------------
-<br></br>
+
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/8O9xXsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
 </p>
@@ -49,7 +49,6 @@ OR
 <b>Refer Screen</b>
 </p>
 
-<br></br>
 <p align="center">
   <img src="http://proxy.ge.tt/thumbnail/3Z6VZsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=screen-02-min_480.png"/>
 </p>
@@ -57,7 +56,6 @@ OR
 <p align="center">
 <b>Earnings Screen</b>
 </p>
-<br></br>
 
 You can use the following style attributes to customize the growth hack screen:
 
