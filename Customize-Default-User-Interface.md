@@ -43,6 +43,8 @@ OR
 ------------------------
 You can use the following style attributes to customize the growth hack screen. 
 
+
+
 1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
 2. <b>av_show_toolbar</b> - <i>yes/no</i>. To set the visibility of toolbar.
 3. <b>av_toolbar_title</b> - <i>String</i>. Title of the toolbar.
