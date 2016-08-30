@@ -43,8 +43,10 @@ OR
 ------------------------
 You can use the following style attributes to customize the growth hack screen. 
 
+<b>Refer Screen</b>
 ![Refer](http://b2.ge.tt/thumbnail/8XcBHsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png)
 
+<b>Earnings Screen</b>
 ![Earnings](http://b2.ge.tt/thumbnail/8yfCIsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-13-07-40.png)
 
 1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
