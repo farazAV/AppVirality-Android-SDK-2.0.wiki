@@ -43,8 +43,7 @@ OR
 ------------------------
 You can use the following style attributes to customize the growth hack screen. 
 
-
-
+<br></br>
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/1EfTKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-13-13.png"/>
 </p>
@@ -52,9 +51,12 @@ You can use the following style attributes to customize the growth hack screen.
 <b>Refer Screen</b>
 </p>
 
-<b>Earnings Screen</b>  
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/93SlKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-16-36.png"/>
+</p>
+</p>
+<p align="center">
+<b>Earnings Screen</b>
 </p>
 
 1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
