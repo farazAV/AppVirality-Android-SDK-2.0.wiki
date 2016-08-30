@@ -41,7 +41,7 @@ OR
 
 <i>AppViralityTheme</i> Style Attributes
 ------------------------
-
+<br></br>
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/8O9xXsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
 </p>
@@ -50,7 +50,7 @@ OR
 </p>
 
 <p align="center">
-  <img src="http://proxy.ge.tt/thumbnail/3Z6VZsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=screen-02-min_480.png"/>
+  <img src="http://proxy.ge.tt/thumbnail/3p4Icsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=screen-02-min_480.png"/>
 </p>
 </p>
 <p align="center">
