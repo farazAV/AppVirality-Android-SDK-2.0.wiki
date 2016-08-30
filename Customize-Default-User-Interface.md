@@ -1,4 +1,4 @@
-Even if you are using the AppVirality's default UI, you can still customize it as per your choice. There are many properties like campaign image, background color, text color etc, which you can set from the AppVirality dashboard, in addition to that you can further customize it using the custom style attributes in the AppViralityUI project.
+``Even if you are using the AppVirality's default UI, you can still customize it as per your choice. There are many properties like campaign image, background color, text color etc, which you can set from the AppVirality dashboard, in addition to that you can further customize it using the custom style attributes in the AppViralityUI project.
 
 You must either use <i>AppViralityTheme</i> as the theme for <i>GrowthHackActivity</i> while declaring it as an activity in you manifest or create a new style extending <i>AppViralityTheme</i> as its parent, modifying the style attributes values as per your requirements and then use this theme for the <i>GrowthHackActivity</i>. Both use cases are as follows:
 
@@ -43,10 +43,10 @@ OR
 ------------------------
 You can use the following style attributes to customize the growth hack screen. 
 
-<b>Refer Screen</b>
+<b>Refer Screen</b>  
 ![Refer](http://b2.ge.tt/thumbnail/8XcBHsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png)
 
-<b>Earnings Screen</b>
+<b>Earnings Screen</b>  
 ![Earnings](http://b2.ge.tt/thumbnail/8yfCIsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-13-07-40.png)
 
 1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
