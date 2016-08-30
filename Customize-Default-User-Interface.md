@@ -39,5 +39,5 @@ OR
 </style>
 ```
 
-AppViralityTheme Style Attributes
+<i>AppViralityTheme</i> Style Attributes
 ------------------------
