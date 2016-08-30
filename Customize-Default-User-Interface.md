@@ -1,3 +1,5 @@
+
+***
 ``Even if you are using the AppVirality's default UI, you can still customize it as per your choice. There are many properties like campaign image, background color, text color etc, which you can set from the AppVirality dashboard, in addition to that you can further customize it using the custom style attributes in the AppViralityUI project.
 
 You must either use <i>AppViralityTheme</i> as the theme for <i>GrowthHackActivity</i> while declaring it as an activity in you manifest or create a new style extending <i>AppViralityTheme</i> as its parent, modifying the style attributes values as per your requirements and then use this theme for the <i>GrowthHackActivity</i>. Both use cases are as follows:
@@ -65,3 +67,4 @@ You can use the following style attributes to customize the growth hack screen.
 14. <b>av_show_custom_ref_code_bar</b> - <i>yes/no</i>. To set the visibility of customize referral code bar on Earnings screen.
 15. <b>av_show_friends_bar</b> - <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
 16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
+*** Gelloooo
