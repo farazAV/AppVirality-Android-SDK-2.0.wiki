@@ -45,7 +45,7 @@ You can use the following style attributes to customize the growth hack screen.
 
 <b>Refer Screen</b>  
 <p align="center">
-  <img src="http://b2.ge.tt/thumbnail/8XcBHsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
+  <img src="http://b2.ge.tt/thumbnail/1EfTKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-13-13.png"/>
 </p>
 
 <b>Earnings Screen</b>  
