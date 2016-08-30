@@ -43,7 +43,7 @@ OR
 ------------------------
 <br></br>
 <p align="center">
-  <img src="http://b2.ge.tt/thumbnail/1EfTKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-13-13.png" width="190" height="320"/>
+  <img src="http://b2.ge.tt/thumbnail/1EfTKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-13-13.png" width="180" height="320"/>
 </p>
 <p align="center">
 <b>Refer Screen</b>
@@ -51,7 +51,7 @@ OR
 
 <br></br>
 <p align="center">
-  <img src="http://b2.ge.tt/thumbnail/93SlKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-16-36.png"/>
+  <img src="http://b2.ge.tt/thumbnail/93SlKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-16-36.png"  width="360" height="640"/>
 </p>
 </p>
 <p align="center">
