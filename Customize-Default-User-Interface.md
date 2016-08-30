@@ -44,7 +44,6 @@ OR
 <br></br>
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/1EfTKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-13-13.png"/>
-<img src="http://b2.ge.tt/thumbnail/93SlKsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-16-36.png"/>
 </p>
 <p align="center">
 <b>Refer Screen</b>
