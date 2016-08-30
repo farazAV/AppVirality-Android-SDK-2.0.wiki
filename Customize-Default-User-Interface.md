@@ -9,7 +9,7 @@ You must either use <i>AppViralityTheme</i> as the theme for <i>GrowthHackActivi
     android:theme="@style/AppViralityTheme" />
 ```
 
-                                                        <b>OR</b>
+<b>OR</b>
 
 <b>AndroidManifest.xml</b>
 ```java
