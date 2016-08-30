@@ -1,6 +1,6 @@
 Even if you are using the AppVirality's default UI, you can still customize it as per your choice. There are many properties like campaign image, background color, text color etc, which you can set from the AppVirality dashboard, in addition to that you can further customize it using the custom style attributes in the AppViralityUI project.
 
-You must either use <i>AppViralityTheme</i> as the theme for <i>GrowthHackActivity</i> while declaring it as an activity in you manifest or create a new style extending <i>AppViralityTheme</i> as its parent, modifying the style attributes values as per your requirements and then use this theme for the <i>GrowthHackActivity</i>.
+You must either use <i>AppViralityTheme</i> as the theme for <i>GrowthHackActivity</i> while declaring it as an activity in you manifest or create a new style extending <i>AppViralityTheme</i> as its parent, modifying the style attributes values as per your requirements and then use this theme for the <i>GrowthHackActivity</i>. Both use cases are as follows:
 
 <b>AndroidManifest.xml</b>
 ```java
@@ -22,7 +22,7 @@ OR
 ```java
 <style name="AVTheme" parent="AppViralityTheme">
     <!--<item name="colorPrimary">@color/colorPrimary</item>
-    <item name="av_show_toolbar">no</item>
+    <item name="av_show_toolbar">yes</item>
     <item name="av_toolbar_text_color">@android:color/white</item>
     <item name="av_toolbar_title">@string/gh_toolbar_title</item>
     <item name="av_toolbar_terms">@string/gh_toolbar_terms</item>
@@ -38,3 +38,6 @@ OR
     <item name="av_show_coupons_bar">no</item>-->
 </style>
 ```
+
+AppViralityTheme Style Attributes
+------------------------
