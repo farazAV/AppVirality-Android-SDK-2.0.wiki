@@ -43,7 +43,7 @@ OR
 ------------------------
 You can use the following style attributes to customize the growth hack screen. 
 
-![](http://www.filedropper.com/screenshot2016-08-30-13-07-34)
+![](http://ge.tt/8XcBHsd2)
 
 1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
 2. <b>av_show_toolbar</b> - <i>yes/no</i>. To set the visibility of toolbar.
