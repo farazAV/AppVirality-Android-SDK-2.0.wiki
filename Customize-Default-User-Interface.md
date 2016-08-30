@@ -51,7 +51,7 @@ OR
 
 <br></br>
 <p align="center">
-  <img src="http://b2.ge.tt/thumbnail/1HhdNsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-30-15-16-36.png"/>
+  <img src="http://proxy.ge.tt/thumbnail/3Z6VZsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=screen-02-min_480.png"/>
 </p>
 </p>
 <p align="center">
