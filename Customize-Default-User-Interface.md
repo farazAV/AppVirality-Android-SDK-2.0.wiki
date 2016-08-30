@@ -41,3 +41,6 @@ OR
 
 <i>AppViralityTheme</i> Style Attributes
 ------------------------
+
+1. <b>colorPrimary</b> - Hex color code. To set the color of toolbar.
+2. <b>av_show_toolbar</b> - yes/no. To set the visibility of toolbar.
