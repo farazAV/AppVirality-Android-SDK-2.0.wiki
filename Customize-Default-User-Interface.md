@@ -41,20 +41,21 @@ OR
 
 <i>AppViralityTheme</i> Style Attributes
 ------------------------
+You can use the following style attributes to customize the growth hack screen. 
 
-1. <b>colorPrimary</b> - Hex color code. To set the color of toolbar.
-2. <b>av_show_toolbar</b> - yes/no. To set the visibility of toolbar.
-3. <b>av_toolbar_title</b> - String. Title of the toolbar.
-4. <b>av_toolbar_terms</b> - String. Terms and conditions text to show.
-5. actionBarSize -> int. To set the height of toolbar.
-6. av_toolbar_text_color -> Hex color code. To set the color of toolbar text.
-7. tabBackground -> Hex color code. To set the tab background color.
-8. tabIndicatorColor -> Hex color code. To set the color of selected tab indicator line.
-9. tabIndicatorHeight -> int. To set the height of selected tab indicator line.
-10. tabSelectedTextColor -> Hex color code. To set the color for selected tab text.
-11. tabTextColor -> Hex color code. To set the tab text color.
-12. av_earnings_bar_color -> Hex color code. To set the color of expandable bars on Earnings screen.
-13. av_show_coupon_pools_bar -> yes/no. To set the visibility of coupon pools on Earnings screen.
-14. av_show_custom_ref_code_bar -> yes/no. To set the visibility of customize referral code bar on Earnings screen.
-15. av_show_friends_bar -> yes/no. To set the visibility of friends bar on Earnings screen.
-16. av_show_coupons_bar -> yes/no. To set the visibility of coupons bar on Earnings screen.
+1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
+2. <b>av_show_toolbar</b> - <i>color</i>yes/no. To set the visibility of toolbar.
+3. <b>av_toolbar_title</b> - <i>color</i>String. Title of the toolbar.
+4. <b>av_toolbar_terms</b> - <i>color</i>String. Terms and conditions.
+5. <b>actionBarSize</b> - <i>int</i>. To set the height of toolbar.
+6. <b>av_toolbar_text_color</b> - <i>color</i>. To set the color of toolbar text.
+7. <b>tabBackground</b> -> <i>color</i>. To set the tab background color.
+8. <b>tabIndicatorColor</b> -> <i>color</i>. To set the color of selected tab indicator line.
+9. <b>tabIndicatorHeight</b> -> <i>int</i>. To set the height of selected tab indicator line.
+10. <b>tabSelectedTextColor</b> -> <i>color</i>. To set the color of selected tab text.
+11. <b>tabTextColor</b> -> <i>color</i>. To set the tab text color.
+12. <b>av_earnings_bar_color</b> -> <i>color</i>. To set the color of expandable bars on Earnings screen.
+13. <b>av_show_coupon_pools_bar</b> -> <i>yes/no</i>. To set the visibility of coupon pools on Earnings screen.
+14. <b>av_show_custom_ref_code_bar</b> -> <i>yes/no</i>. To set the visibility of customize referral code bar on Earnings screen.
+15. <b>av_show_friends_bar</b> -> <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
+16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
