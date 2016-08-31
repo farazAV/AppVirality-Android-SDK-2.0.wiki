@@ -74,3 +74,5 @@ private void showRegisterScreen() {
      startActivity(new Intent(MainActivity.this, RegistrationActivity.class));
 }
 </code></pre>
+
+<b>Tip: </b>You can easily customize the welcome screen using <i>WelcomScreenActivity.java</i> class and <i>activity_welcome_screen.xml</i> layout file in the UI project.
