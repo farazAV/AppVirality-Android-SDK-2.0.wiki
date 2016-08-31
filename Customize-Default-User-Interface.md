@@ -45,16 +45,10 @@ OR
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/8O9xXsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
 </p>
-<p align="center">
-<b>Refer Screen</b>
-</p>
 
 <p align="center">
   <img src="http://proxy.ge.tt/thumbnail/3p4Icsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=screen-02-min_480.png"/>
 </p>
-</p>
-<p align="center">
-<b>Earnings Screen</b>
 </p>
 <br></br>
 
