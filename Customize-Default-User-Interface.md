@@ -75,3 +75,15 @@ You can use the following style attributes to customize the growth hack screen:
 14. <b>av_show_custom_ref_code_bar</b> - <i>yes/no</i>. To set the visibility of customize referral code bar on Earnings screen.
 15. <b>av_show_friends_bar</b> - <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
 16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
+
+Customizing Welcome Screen
+------------------------
+You can easily customize the welcome screen using <i>WelcomScreenActivity.java</i> class and <i>activity_welcome_screen.xml</i> layout file in the UI project.
+
+Customizing PopUp and Mini Notification 
+------------------------
+To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i>launch_popup</i> layout file in the UI project.
+
+Customizing PopUp and Mini Notification 
+------------------------
+To customize a Mini Notification you need to modify the <i>CustomPopUp.java</i> class and <i>launch_mini_notification</i> layout file in the UI project.
