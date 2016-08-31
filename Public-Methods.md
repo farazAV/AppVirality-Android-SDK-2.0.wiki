@@ -69,7 +69,7 @@ Returns the <i>AppVirality</i> class singleton, instantiating it if not already 
 void checkAttribution(CheckAttributionListener checkAttributionListener)
 ```
 
-Calls "/checkforattribution" API to check the attribution status for a user and returns the response in the callback. This method can be used to check if the user is an existing user, referred user, etc.
+This callback is used to check the attribution status for a user, it returns the user and referrer data in the callback. This method can be used to check if the user is an existing user, referred user, etc.
 
 <H4>Parameters</H4>
 
