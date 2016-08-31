@@ -84,7 +84,7 @@ You can easily customize the welcome screen using <i>WelcomScreenActivity.java</
   <img src="http://proxy.ge.tt/thumbnail/8nj28ud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-14-49-16.png"/>
 </p>
 
-Customizing PopUp and Mini Notification 
+Customizing Popup to launch growth hack
 ------------------------
 To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i>launch_popup</i> layout file in the UI project.
 
@@ -92,7 +92,7 @@ To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i
   <img src="http://b2.ge.tt/thumbnail/6itdHud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-15-43-13.png"/>
 </p>
 
-Customizing PopUp and Mini Notification 
+Customizing Mini Notification to launch growth hack
 ------------------------
 To customize a Mini Notification you need to modify the <i>CustomPopUp.java</i> class and <i>launch_mini_notification</i> layout file in the UI project.
 
