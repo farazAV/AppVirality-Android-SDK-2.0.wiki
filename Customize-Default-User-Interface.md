@@ -41,7 +41,7 @@ OR
 </style>
 ```
 
-####<i>AppViralityTheme</i> Style Attributes
+####<i>AppViralityTheme</i> Style Attributes:
 <br></br>
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/8O9xXsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
