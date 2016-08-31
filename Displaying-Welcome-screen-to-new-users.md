@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="http://proxy.ge.tt/thumbnail/8nj28ud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-14-49-16.png"/>
+</p>
 You can show a personalized welcome screen to the new users(friends) who install the app using someone's referral, displaying them the referrer's name, image, some welcome message describing the reward on install or signup and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu > App Details > Campaign Options Menu > Landing Pages > text box under the label "Configure In-App Welcome Message").
 
 To show a welcome screen use the following code blocks in your main activity
