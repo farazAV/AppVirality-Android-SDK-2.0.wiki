@@ -80,6 +80,10 @@ Customizing Welcome Screen
 ------------------------
 You can easily customize the welcome screen using <i>WelcomScreenActivity.java</i> class and <i>activity_welcome_screen.xml</i> layout file in the UI project.
 
+<p align="center">
+  <img src="http://proxy.ge.tt/thumbnail/8nj28ud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-14-49-16.png"/>
+</p>
+
 Customizing PopUp and Mini Notification 
 ------------------------
 To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i>launch_popup</i> layout file in the UI project.
