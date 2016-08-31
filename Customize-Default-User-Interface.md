@@ -84,7 +84,7 @@ Customizing Popup to launch growth hack
 To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i>launch_popup</i> layout file in the UI project.
 
 <p align="center">
-  <img src="http://b2.ge.tt/thumbnail/6itdHud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-15-43-13.png"/>
+  <img src="http://b2.ge.tt/thumbnail/2aPBaud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
 </p>
 
 Customizing Mini Notification to launch growth hack
@@ -92,5 +92,5 @@ Customizing Mini Notification to launch growth hack
 To customize a Mini Notification you need to modify the <i>CustomPopUp.java</i> class and <i>launch_mini_notification</i> layout file in the UI project.
 
 <p align="center">
-  <img src="http://proxy.ge.tt/thumbnail/7aL0Iud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-15-43-30.png"/>
+  <img src="http://proxy.ge.tt/thumbnail/8kMdaud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-17-52-04.png"/>
 </p>
