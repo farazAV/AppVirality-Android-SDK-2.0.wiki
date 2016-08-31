@@ -24,7 +24,7 @@ INDEX
 1. CheckAttributionListener
 ----------------------
 
-Callback interface for when the "/checkforattribution" API finishes execution. This interface is used to receive a callback while checking the attribution status for the user.
+Its a Callback interface used to receive a callback while checking the attribution status for a user.
 
 <H4>Public Methods</H4>
 
