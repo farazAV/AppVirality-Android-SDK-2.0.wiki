@@ -56,6 +56,7 @@ OR
 <p align="center">
 <b>Earnings Screen</b>
 </p>
+<br></br>
 
 You can use the following <i>AppViralityTheme</i> style attributes to customize the growth hack screen:
 
