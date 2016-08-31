@@ -41,7 +41,6 @@ OR
 </style>
 ```
 
-####<i>AppViralityTheme</i> Style Attributes:
 <br></br>
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/8O9xXsd2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
@@ -58,7 +57,7 @@ OR
 <b>Earnings Screen</b>
 </p>
 
-You can use the following style attributes to customize the growth hack screen:
+You can use the following <i>AppViralityTheme</i> style attributes to customize the growth hack screen:
 
 1. <b>colorPrimary</b> - <i>color</i>. To set the color of toolbar.
 2. <b>av_show_toolbar</b> - <i>yes/no</i>. To set the visibility of toolbar.
