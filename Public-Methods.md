@@ -465,3 +465,20 @@ This method is used to get a reward message under product sharing campaign to be
 <H4>Returns</H4>
 
 * <b>String</b> - Reward message, if at least one of referrer and friend has reward on sharing the product; else null. 
+
+33. getCampaignDetail
+----------------------
+```java
+CampaignDetail getCampaignDetail(Constants.GrowthHackType growthHackType, ArrayList<CampaignDetail> campaignDetails)
+```
+
+This method is used to get campaign detail for a particular growth hack type from a list of campaign details.
+
+<H4>Parameters</H4>
+
+* <b>growthHackType</b> - <i>enum</i>. Type of growth hack whose campaign detail you want to get from the list. Ex, Constants.GrowthHackType.Word_of_Mouth, Constants.GrowthHackType.Loyalty_Program, etc.
+* <b>campaignDetails</b> - <i>ArrayList<CampaignDetail></i>. Array list of campaign details.
+
+<H4>Returns</H4>
+
+* <b>CampaignDetail</b> - Campaign Details for the requested growth hack type.
