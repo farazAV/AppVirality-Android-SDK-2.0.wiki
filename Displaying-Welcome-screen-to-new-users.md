@@ -8,30 +8,20 @@ To show a welcome screen use the following code blocks in your main activity
 
 Check if the user is not an existing user to display the welcome screen
 
-<pre><code>
+```java
 import com.appvirality.AppVirality;
+...
 
-public class MainActivity extends AppCompatActivity {
-
-AppVirality appVirality;
 private static final int REG_SCREEN_REQ_CODE = 100;
-
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-
-appVirality = AppVirality.getInstance();
+AppVirality appVirality = AppVirality.getInstance();
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
-
-}
-
-}
-</code></pre>
+```
 
 Get referrer details from the SDK, if the conditions in the following code block are true save install event and display welcome screen
 
-<pre><code>
+```java
 private void showWelcomeScreen() {
 appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
        @Override
@@ -55,11 +45,11 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
       }
 });
 }
-</code></pre>
+```
 
 In case the reward is on signup, show the registration or signup screen as the welcome screen closes
 
-<pre><code>
+```java
 @Override
 protected void onActivityResult(int requestCode, int resultCode, Intent data) {
      super.onActivityResult(requestCode, resultCode, data);
@@ -67,12 +57,12 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
            showRegisterScreen();
      }
 }
-</code></pre>
+```
 
-<pre><code>
+```
 private void showRegisterScreen() {
      startActivity(new Intent(MainActivity.this, RegistrationActivity.class));
 }
-</code></pre>
+```
 
 <b>Tip: </b>You can easily customize the welcome screen using <i>WelcomScreenActivity.java</i> class and <i>activity_welcome_screen.xml</i> layout file in the UI project.
