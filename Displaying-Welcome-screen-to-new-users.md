@@ -4,12 +4,13 @@ You can show a personalized welcome screen to the new users(friends) who install
   <img src="http://proxy.ge.tt/thumbnail/8nj28ud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-14-49-16.png"/>
 </p>
 
-To show a welcome screen use the following code blocks in your main activity
+To show a welcome screen use the following code blocks in your main activity.
 
 In the <i>onCreate</i> method of your main activity, check if the user is not an existing user to display the welcome screen
 
 ```java
 import com.appvirality.AppVirality;
+import com.appvirality.appviralityui.activities.WelcomeScreenActivity;
 ...
 
 private static final int REG_SCREEN_REQ_CODE = 100;
@@ -36,6 +37,7 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
                          }
                     });
                 }
+                // Replace WelcomeScreenActivity with your own welcome screen if you are not using AppViralityUI
                 Intent intent = new Intent(MainActivity.this, WelcomeScreenActivity.class);
                 intent.putExtra("referrer_details", referrerDetails.toString());
                 startActivityForResult(intent, REG_SCREEN_REQ_CODE);
@@ -62,6 +64,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 
 ```
 private void showRegisterScreen() {
+     // Replace RegistrationActivity with your app's registration activity
      startActivity(new Intent(MainActivity.this, RegistrationActivity.class));
 }
 ```
