@@ -13,7 +13,7 @@ import com.appvirality.AppVirality;
 ...
 
 private static final int REG_SCREEN_REQ_CODE = 100;
-AppVirality appVirality = AppVirality.getInstance();
+AppVirality appVirality = AppVirality.getInstance(this);
 if(!appVirality.isExistingUser()) {
      showWelcomeScreen();
 }
@@ -26,12 +26,13 @@ private void showWelcomeScreen() {
 appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
        @Override
        public void onReferrerDetailsReady(JSONObject referrerDetails) {
+           // check if the user has referrer and is not an existing user
            if (referrerDetails != null && appVirality.isReferredUser() && !appVirality.isExistingUser()) {
                 if (!referrerDetails.optString("friend_reward_event").equalsIgnoreCase("Install")) {
                      appVirality.saveConversionEvent("Install", null, null, null, Constants.GrowthHackType.Word_of_Mouth, new AppVirality.ConversionEventListener() {
                          @Override
                          public void onResponse(boolean isSuccess, String message, String errorMsg) {
-                             // isSuccess would be true with message if conversion event is successful, else would be false with errorMsg
+                             // isSuccess would be True if conversion event is successful, else would be False
                          }
                     });
                 }
