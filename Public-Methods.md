@@ -46,6 +46,7 @@ INDEX
 30. [setReferrerKey(Context context, String referrer)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#30-setreferrerkey)
 31. [hasProductSharingReward(String sku, String category, int price)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#31-hasproductsharingreward)
 32. [getProductSharingRewardMsg(String sku, String category, int price)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#32-getproductsharingrewardmsg)
+33. [getCampaignDetail(Constants.GrowthHackType growthHackType, ArrayList<CampaignDetail> campaignDetails)](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Public-Methods#33-getcampaigndetail)
 
 1. getInstance
 ----------------------
