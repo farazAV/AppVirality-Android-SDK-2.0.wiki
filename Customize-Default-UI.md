@@ -66,7 +66,7 @@ You can use the following <i>AppViralityTheme</i> style attributes to customize 
 10. <b>tabSelectedTextColor</b> - <i>color</i>. To set the color of selected tab text.
 11. <b>tabTextColor</b> - <i>color</i>. To set the tab text color.
 12. <b>av_earnings_bar_color</b> - <i>color</i>. To set the color of expandable bars on Earnings screen.
-13. <b>av_show_coupon_pools_bar</b> - <i>yes/no</i>. To set the visibility of coupon pools on Earnings screen.
+13. <b>av_show_coupon_pools_bar</b> - <i>yes/no</i>. To set the visibility of coupon pools bar on Earnings screen.
 14. <b>av_show_custom_ref_code_bar</b> - <i>yes/no</i>. To set the visibility of customize referral code bar on Earnings screen.
 15. <b>av_show_friends_bar</b> - <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
 16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
