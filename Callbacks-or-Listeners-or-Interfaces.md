@@ -163,7 +163,7 @@ Callback method, called when the campaign details will be ready with the SDK. Th
 
 <H4>Parameters</H4>
 
-* <b>campaignDetails</b> - ArrayList<CampaignDetail>.Array list of CampaignDetail class objects, which contains various campaign related data like campaignId, campaignTitle, etc
+* <b>campaignDetails</b> - ArrayList&lt;CampaignDetail&gt;.Array list of CampaignDetail class objects, which contains various campaign related data like campaignId, campaignTitle, etc
 * <b>refreshImages</b> - boolean. True, if Word of Mouth campaign details are changed ; else False
 <b>NOTE: </b>You must download all the Word of Mouth campaign images whenever you get this as <i>True</i>, as it would be provided only once on campaign details change
 * <b>errorMsg</b> - String. Error message, if the API call to fetch campaigns gets failed ; else NULL
