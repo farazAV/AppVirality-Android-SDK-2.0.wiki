@@ -478,7 +478,7 @@ This method is used to get campaign detail for a particular growth hack type fro
 <H4>Parameters</H4>
 
 * <b>growthHackType</b> - <i>enum</i>. Type of growth hack whose campaign detail you want to get from the list. Ex, Constants.GrowthHackType.Word_of_Mouth, Constants.GrowthHackType.Loyalty_Program, etc.
-* <b>campaignDetails</b> - <i>ArrayList<CampaignDetail></i>. Array list of campaign details.
+* <b>campaignDetails</b> - <i>ArrayListlt;CampaignDetailgt;</i>. Array list of campaign details.
 
 <H4>Returns</H4>
 
