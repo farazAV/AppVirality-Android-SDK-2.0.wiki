@@ -33,7 +33,7 @@ appVirality.getReferrerDetails(new AppVirality.ReferrerDetailsReadyListener() {
                      appVirality.saveConversionEvent("Install", null, null, null, Constants.GrowthHackType.Word_of_Mouth, new AppVirality.ConversionEventListener() {
                          @Override
                          public void onResponse(boolean isSuccess, String message, String errorMsg) {
-                             // isSuccess would be True if conversion event is successful, else would be False
+                             // isSuccess would be True if user got any reward for the event
                          }
                     });
                 }
