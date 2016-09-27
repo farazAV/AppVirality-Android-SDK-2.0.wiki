@@ -71,11 +71,11 @@ You can use the following <i>AppViralityTheme</i> style attributes to customize 
 15. <b>av_show_friends_bar</b> - <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
 16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
 
-<b>NOTE:</b> You can further customize the growth hack screen using <i>GrowthHackActivity.java</i>, <i>ReferFragment.java</i>, <i>EarningsFragment.java</i> class files and <i>activity_growth_hack.xml</i>, <i>fragment_refer.xml</i>, <i>fragment_earnings.xml</i> layout files.
+<b>NOTE:</b> You can further customize the growth hack screen using <i>GrowthHackActivity.java</i>, <i>ReferFragment.java</i>, <i>EarningsFragment.java</i> class files and <i>activity_growth_hack.xml</i>, <i>fragment_refer.xml</i>, <i>fragment_earnings.xml</i> layout files in the AppViralityUI project.
 
 Customizing Welcome Screen
 ------------------------
-You can easily customize the welcome screen using <i>WelcomScreenActivity.java</i> class and <i>activity_welcome_screen.xml</i> layout file in the UI project.
+You can easily customize the welcome screen using <i>WelcomScreenActivity.java</i> class and <i>activity_welcome_screen.xml</i> layout file in the AppViralityUI project.
 
 <p align="center">
   <img src="http://proxy.ge.tt/thumbnail/8nj28ud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-14-49-16.png"/>
@@ -83,7 +83,7 @@ You can easily customize the welcome screen using <i>WelcomScreenActivity.java</
 
 Customizing Popup to launch growth hack
 ------------------------
-To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i>launch_popup</i> layout file in the UI project.
+To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i>launch_popup</i> layout file in the AppViralityUI project.
 
 <p align="center">
   <img src="http://b2.ge.tt/thumbnail/2aPBaud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png"/>
@@ -91,7 +91,7 @@ To customize a Popup you need to modify the <i>CustomPopUp.java</i> class and <i
 
 Customizing Mini Notification to launch growth hack
 ------------------------
-To customize a Mini Notification you need to modify the <i>CustomPopUp.java</i> class and <i>launch_mini_notification</i> layout file in the UI project.
+To customize a Mini Notification you need to modify the <i>CustomPopUp.java</i> class and <i>launch_mini_notification</i> layout file in the AppViralityUI project.
 
 <p align="center">
   <img src="http://proxy.ge.tt/thumbnail/8kMdaud2/0/user-99OBsz0agmUNMhn5MToLUIugwZZUVFOF68KRf-/0x675.png?ofn=Screenshot_2016-08-31-17-52-04.png"/>
