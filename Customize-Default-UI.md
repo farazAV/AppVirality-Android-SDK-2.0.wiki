@@ -71,7 +71,7 @@ You can use the following <i>AppViralityTheme</i> style attributes to customize 
 15. <b>av_show_friends_bar</b> - <i>yes/no</i>. To set the visibility of friends bar on Earnings screen.
 16. <b>av_show_coupons_bar</b> - <i>yes/no</i>. To set the visibility of coupons bar on Earnings screen.
 
-<b>NOTE:</b> You can further customize the growth hack screen using <i>GrowthHackActivity.java</i>, <i>ReferFragment.java</i>, <i>EarningsFragment.java</i> class files and <i>activity_growth_hack.xml?</i>, <i>fragment_refer.xml?</i>, <i>fragment_earnings.xml?</i> layout files.
+<b>NOTE:</b> You can further customize the growth hack screen using <i>GrowthHackActivity.java</i>, <i>ReferFragment.java</i>, <i>EarningsFragment.java</i> class files and <i>activity_growth_hack.xml</i>, <i>fragment_refer.xml</i>, <i>fragment_earnings.xml</i> layout files.
 
 Customizing Welcome Screen
 ------------------------
