@@ -26,10 +26,10 @@ appVirality.saveConversionEvent(event, transactionValue, transactionUnit, campai
 });
 ```
 
-a) <b>event</b> - <i>String</i>. Event Name. i.e. standard events: <i>install</i>, <i>signup</i>, <i>transaction</i>, or some other custom event
+a) <b>event</b> - <i>String</i>. Event Name. i.e. standard events: <i>install</i>, <i>signup</i>, <i>transaction</i>, or some other custom event  
 b) <b>transactionValue</b> - <i>String</i>. Amount of transaction done by user, or NULL if not applicable  
 c) <b>transactionUnit</b> - <i>String</i>. Unit for the transaction done by user, or NULL if not applicable  
-d) <b>campaignId</b> - <i>String</i>. Campaign ID, if there are multiple campaigns for the growth hack for which recording the event ; else NULL
+d) <b>campaignId</b> - <i>String</i>. Campaign ID, if there are multiple campaigns for the growth hack for which recording the event ; else NULL  
 e) <b>growthHackType</b> - <i>enum</i>. Type of growth hack for which you want to register event.
 <b>Constants.GrowthHackType.Loyalty_Program</b> in this case  
 f) <b>conversionEventListener</b> - <i>[ConversionEventListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#6-conversioneventlistener)</i>. Callback interface if you want to get a callback after API execution ; else NULL  
