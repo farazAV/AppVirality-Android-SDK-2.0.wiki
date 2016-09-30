@@ -26,6 +26,8 @@ appVirality.saveConversionEvent(event, transactionValue, transactionUnit, campai
 });
 ```
 
+<u><b>Parameters</u>:</b>
+
 a) <b>event</b> - <i>String</i>. Event Name. i.e. standard events: <i>install</i>, <i>signup</i>, <i>transaction</i>, or some other custom event  
 b) <b>transactionValue</b> - <i>String</i>. Amount of transaction done by user, or NULL if not applicable  
 c) <b>transactionUnit</b> - <i>String</i>. Unit for the transaction done by user, or NULL if not applicable  
