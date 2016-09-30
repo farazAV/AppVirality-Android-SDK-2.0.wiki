@@ -35,3 +35,18 @@ d) <b>campaignId</b> - <i>String</i>. Campaign ID, if there are multiple campaig
 e) <b>growthHackType</b> - <i>enum</i>. Type of growth hack for which you want to register event.
 <b>Constants.GrowthHackType.Loyalty_Program</b> in this case  
 f) <b>conversionEventListener</b> - <i>[ConversionEventListener](https://github.com/farazAV/AppVirality-Android-SDK-2.0/wiki/Callbacks-or-Listeners-or-Interfaces#6-conversioneventlistener)</i>. Callback interface if you want to get a callback after API execution ; else NULL  
+
+How to execute the Loyalty Program inside app ecosystem? 
+---------------
+Whenever you identify a loyal customer and would like to reward him/her under any of your active <b>Loyalty Program</b> campaign, the above code block shall execute upon the reward rules configured by you on the AppVirality Dashboard.
+Rewarding a customer under any active Loyalty Program campaign needs the reward event to be recorded.
+
+Hence, it is recommended you set up a process to select/identify users who seem to be loyal, i.e. make purchases regularly, etc. and mark them up with an identifier, say a Boolean user property <b>Loyal</b>.
+
+That way upon each conversion event, you can execute above code block only when Loyal is TRUE. Thus you will ensure that only your loyal customers are being rewarded and not everyone.
+
+Additionally, you will need to set up a dedicated campaign for Loyalty program in your AppVirality Dashboard. Your campaign rules will dictate the rewards for your Loyal users.
+
+Navigate to: Dashboard >> Create Campaign >> Loyalty Program >> Set up your campaign here
+
+![Alt text](https://avdocsstorage.blob.core.windows.net/developerdocs/2016/09/Loyalty-Campaign.png)
