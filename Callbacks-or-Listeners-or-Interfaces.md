@@ -245,13 +245,13 @@ Callback interface for when the "/customizereferralcode" API finishes execution.
 <H4>Public Methods</H4>
 
 ```java
-void onCustomRefCodeSet(boolean isSet, String errorMsg);
+void onCustomRefCodeSet(boolean isSuccess, String errorMsg);
 ```
 Callback method, when the "/customizereferralcode" API finishes execution. This will only be called if you have requested for the callback, passing a valid <i>CampaignTermsListener</i> instance while invoking the SDK method to customize the referral code for a user.
 
 <H4>Parameters</H4>
 
-* <b>isSet</b> - boolean. True, if referral code is customized successfully; else False
+* <b>isSuccess</b> - boolean. True, if referral code is customized successfully; else False
 * <b>errorMsg</b> - String. Error message, if the API call gets failed ; else NULL
 
 10. UserBalanceListener
