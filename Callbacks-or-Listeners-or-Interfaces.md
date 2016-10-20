@@ -199,7 +199,7 @@ Callback method, when the "/saveconversionevent" API finishes execution. This wi
 
 <H4>Parameters</H4>
 
-* <b>isSuccess</b> - boolean. True, if the conversion event is saved successfully ; else False
+* <b>isSuccess</b> - boolean. True, if user got any reward for the event ; else False
 * <b>message</b> - String. Message to display if API call is successful
 * <b>errorMsg</b> - String. Error message, if the API call gets failed ; else NULL
 
