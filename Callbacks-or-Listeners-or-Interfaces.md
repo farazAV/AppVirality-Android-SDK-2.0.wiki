@@ -38,27 +38,25 @@ Callback method, called when the "/checkforattribution" API finishes execution. 
 * <b>responseData</b> - JSONObject. User attribution data returned by the API, null if the call fails
 ```json
 {
-	"customUrl": "",
-	"customDomain": "",
-	"isExistingUser": true,
-	"hasReferrer": false,
-	"referrerCode": "",
-	"referrerName": "",
-	"profileImage": "",
-	"rewardType": "",
-	"friendReward": "",
-	"friendRewardUnit": "",
-	"friendRewardEvent": "",
-	"friendIncentiveDesc": "",
-	"welcomeMessage": "",
-	"offerTitleColor": "",
-	"campaignBGColor": "",
-	"offerDescriptionColor": "",
-	"attributionSetting": "1",
-	"isReferrerConfirmed": false,
-	"success": true,
-	"statusCode": 0,
-	"Message": ""
+	"user_key": "ff86355995aa48b38b4f726b8383dd85",
+	"user_email": "",
+	"is_existing_user": true,
+	"is_referred_user": false,
+	"referral_code": "",
+	"referrer_name": "",
+	"referrer_image_url": "",
+	"reward_type": "",
+	"friend_reward": "",
+	"friend_reward_unit": "",
+	"friend_reward_event": "",
+	"friend_incentive_desc": "",
+	"welcome_message": "",
+	"offer_title_color": "",
+	"campaign_bg_color": "",
+	"offer_desc_color": "",
+	"attribution_setting": "1",
+	"attribution_confirmed": false,
+	"is_reward_exists": false
 }
 ```
 * <b>errorMsg</b> - String. Error message, if the API call gets failed; else NULL
